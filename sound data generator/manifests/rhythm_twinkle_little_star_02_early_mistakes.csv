@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,6,early,6,7,G4,F4,0.330000,0.198000,4.800000,4.602000,G4->F4 is early by 198 ms

@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_santoki_09,santoki,산토끼,rhythm,late,21,E4,G4,11.142851,11.142851,0.176786,11.142851,11.319637,0,late boundary by 177 ms
+mixed_piano_santoki_09,santoki,산토끼,pitch,wrong_note,24,F4,D#4,12.214279,12.749993,0.000000,,,0,wrong note
+mixed_piano_santoki_09,santoki,산토끼,silence,missing_note,7,D4,REST,3.535712,4.071426,0.000000,,,1,target note is omitted
+mixed_piano_santoki_09,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played

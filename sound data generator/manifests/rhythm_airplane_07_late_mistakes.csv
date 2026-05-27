@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_airplane_07_late,airplane,비행기,21,late,21,22,D4,E4,0.500000,0.277778,14.444445,14.722223,D4->E4 is late by 278 ms

@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_nabiya_08_early,nabiya,나비야,26,early,26,27,G4,C5,0.400000,0.230769,16.153844,15.923075,G4->C5 is early by 231 ms

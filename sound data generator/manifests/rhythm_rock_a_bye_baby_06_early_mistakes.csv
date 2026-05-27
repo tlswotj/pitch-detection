@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,63,early,63,64,B5,A5,0.330000,0.286956,70.869547,70.582591,B5->A5 is early by 287 ms

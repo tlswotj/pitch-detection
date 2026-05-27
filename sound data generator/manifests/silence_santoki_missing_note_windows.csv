@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_santoki_missing_note,santoki,산토끼,missing_note,0.000000,0.535714,1,G4,target note but performance is silent
+silence_santoki_missing_note,santoki,산토끼,missing_note,4.285712,4.821426,1,D4,target note but performance is silent
+silence_santoki_missing_note,santoki,산토끼,missing_note,8.571424,9.107138,1,C4,target note but performance is silent
+silence_santoki_missing_note,santoki,산토끼,missing_note,12.857136,13.928564,1,C4,target note but performance is silent

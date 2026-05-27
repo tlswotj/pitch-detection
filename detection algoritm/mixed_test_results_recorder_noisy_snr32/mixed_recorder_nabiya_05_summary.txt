@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_recorder_nabiya_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio_noisy/noisy_snr32/audio/mixed_recorder_nabiya_05_noisy_snr32.wav"
+  BPM:       104.000
+  Audio:     44100 Hz, 2 channel(s), 18.74 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    recorder
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            935
+  Overall accuracy:  752/935 (80.4%)
+  Note accuracy:     718/862 (83.3%)
+  Rest accuracy:     34/73 (46.6%)
+  Stable accuracy:   700/775 (90.3% after 100 ms transitions)
+  Change delay <= 100 ms: 22/31
+  Worst measured change delay: 1644.6 ms

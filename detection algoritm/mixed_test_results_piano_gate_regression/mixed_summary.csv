@@ -1,0 +1,2 @@
+instrument,tests,state_accuracy,pitch_accuracy,silence_accuracy,pitch_error_recall,missing_note_recall,played_in_rest_recall,rhythm_accuracy,rhythm_recall,rhythm_precision,pitch_frames,rhythm_boundaries
+piano,100,0.998087,0.997082,1.000000,1.000000,1.000000,1.000000,0.978512,0.990000,0.660000,84977,2420

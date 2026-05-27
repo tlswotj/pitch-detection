@@ -1,0 +1,5 @@
+song_slug,title,detected_mistakes,total_mistakes,outside_note_frames,outside_miss_frames,outside_miss_rate,detector_csv,detector_summary
+twinkle_little_star,작은별,3,3,1333,52,3.9,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/twinkle_little_star_wrong_detection.csv,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/twinkle_little_star_wrong_summary.txt
+airplane,비행기,3,3,733,24,3.3,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/airplane_wrong_detection.csv,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/airplane_wrong_summary.txt
+nabiya,나비야,3,3,763,28,3.7,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/nabiya_wrong_detection.csv,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/nabiya_wrong_summary.txt
+santoki,산토끼,3,3,598,34,5.7,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/santoki_wrong_detection.csv,/home/shin/Desktop/pitch Detection/detection algoritm/childrens_song_test_results/santoki_wrong_summary.txt

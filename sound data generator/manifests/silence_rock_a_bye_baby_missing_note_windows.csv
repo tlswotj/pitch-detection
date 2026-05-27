@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_rock_a_bye_baby_missing_note,rock_a_bye_baby,Rock-a-bye Baby,missing_note,5.652172,6.304346,1,B3,target note but performance is silent
+silence_rock_a_bye_baby_missing_note,rock_a_bye_baby,Rock-a-bye Baby,missing_note,19.565212,19.999995,1,G4,target note but performance is silent
+silence_rock_a_bye_baby_missing_note,rock_a_bye_baby,Rock-a-bye Baby,missing_note,66.521722,66.956505,1,A5,target note but performance is silent
+silence_rock_a_bye_baby_missing_note,rock_a_bye_baby,Rock-a-bye Baby,missing_note,78.913023,80.414381,1,G5,target note but performance is silent

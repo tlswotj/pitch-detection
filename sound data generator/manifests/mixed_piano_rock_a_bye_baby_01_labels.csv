@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,15,B4,A4,13.565214,13.565214,0.286956,13.565214,13.852170,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,33,D4,C4,22.347820,22.782603,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,31,E4,REST,21.391299,21.826081,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played

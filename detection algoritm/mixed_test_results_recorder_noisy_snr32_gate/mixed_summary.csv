@@ -1,0 +1,2 @@
+instrument,tests,state_accuracy,pitch_accuracy,silence_accuracy,pitch_error_recall,missing_note_recall,played_in_rest_recall,rhythm_accuracy,rhythm_recall,rhythm_precision,pitch_frames,rhythm_boundaries
+recorder,100,0.993697,0.990347,1.000000,1.000000,1.000000,1.000000,0.979752,1.000000,0.671141,84641,2420

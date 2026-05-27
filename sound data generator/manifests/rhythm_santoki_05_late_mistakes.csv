@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_santoki_05_late,santoki,산토끼,14,late,14,15,C4,G4,0.250000,0.133929,8.035710,8.169638,C4->G4 is late by 134 ms

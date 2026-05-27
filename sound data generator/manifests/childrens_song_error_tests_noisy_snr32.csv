@@ -1,0 +1,5 @@
+song_slug,title,bpm,notes,target_midi,wrong_midi,wrong_wav,mistakes_csv,source_note
+twinkle_little_star,작은별,100.000,42,midi/twinkle_little_star_target.mid,midi/twinkle_little_star_wrong_performance.mid,audio_noisy/noisy_snr32/audio/twinkle_little_star_wrong_performance_noisy_snr32.wav,manifests/twinkle_little_star_mistakes.csv,standard C-major Twinkle melody
+airplane,비행기,108.000,25,midi/airplane_target.mid,midi/airplane_wrong_performance.mid,audio_noisy/noisy_snr32/audio/airplane_wrong_performance_noisy_snr32.wav,manifests/airplane_mistakes.csv,Korean 비행기/Mary Had a Little Lamb solfege sequence
+nabiya,나비야,104.000,28,midi/nabiya_target.mid,midi/nabiya_wrong_performance.mid,audio_noisy/noisy_snr32/audio/nabiya_wrong_performance_noisy_snr32.wav,manifests/nabiya_mistakes.csv,Korean 나비야 beginner solfege sequence
+santoki,산토끼,112.000,25,midi/santoki_target.mid,midi/santoki_wrong_performance.mid,audio_noisy/noisy_snr32/audio/santoki_wrong_performance_noisy_snr32.wav,manifests/santoki_mistakes.csv,Korean 산토끼 solfege sequence

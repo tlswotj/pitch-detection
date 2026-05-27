@@ -1,0 +1,19 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/silence_rock_a_bye_baby_missing_note_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/silence_rock_a_bye_baby_missing_note.wav"
+  BPM:       69.000
+  Audio:     44100 Hz, 2 channel(s), 80.46 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            4021
+  Overall accuracy:  3767/4021 (93.7%)
+  Note accuracy:     1768/2011 (87.9%)
+  Rest accuracy:     1999/2010 (99.5%)
+  Stable accuracy:   3484/3621 (96.2% after 100 ms transitions)
+  Change delay <= 100 ms: 76/79
+  Worst measured change delay: 2647.8 ms

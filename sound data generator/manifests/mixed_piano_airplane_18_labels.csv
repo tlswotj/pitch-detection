@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_airplane_18,airplane,비행기,rhythm,early,24,D4,E4,15.444445,15.444445,0.222222,15.444445,15.222223,0,early boundary by 222 ms
+mixed_piano_airplane_18,airplane,비행기,pitch,wrong_note,21,E4,D4,12.666667,13.222223,0.000000,,,0,wrong note
+mixed_piano_airplane_18,airplane,비행기,silence,missing_note,12,E4,REST,7.333334,7.888889,0.000000,,,1,target note is omitted
+mixed_piano_airplane_18,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played

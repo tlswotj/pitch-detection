@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_nabiya_01_late,nabiya,나비야,0,late,0,1,G4,E4,0.250000,0.144231,0.576923,0.721154,G4->E4 is late by 144 ms

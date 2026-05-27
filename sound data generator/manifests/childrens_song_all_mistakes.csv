@@ -1,0 +1,13 @@
+song_slug,title,mistake_id,kind,target_index,target_note,performance_note,start_s,end_s,description
+twinkle_little_star,작은별,twinkle_little_star_1,pitch,5,A4,G#4,3.000000,3.600000,"A4 should be played, but performance plays G#4"
+twinkle_little_star,작은별,twinkle_little_star_2,late,12,D4,D4,8.400000,8.700000,D4 is held 0.5 beat too long before C4
+twinkle_little_star,작은별,twinkle_little_star_3,pitch,31,G4,A4,21.000000,21.600000,"G4 should be played, but performance plays A4"
+airplane,비행기,airplane_1,pitch,2,C4,C#4,1.111111,1.666667,"C4 should be played, but performance plays C#4"
+airplane,비행기,airplane_2,early,6,E4,E4,4.166667,4.444444,E4 ends 0.5 beat too early before D4
+airplane,비행기,airplane_3,pitch,22,E4,D4,14.444444,15.000000,"E4 should be played, but performance plays D4"
+nabiya,나비야,nabiya_1,pitch,4,F4,F#4,2.307692,2.884615,"F4 should be played, but performance plays F#4"
+nabiya,나비야,nabiya_2,late,11,F4,F4,6.923077,7.211538,F4 is held 0.5 beat too long before G4
+nabiya,나비야,nabiya_3,pitch,24,E4,D#4,14.423077,15.000000,"E4 should be played, but performance plays D#4"
+santoki,산토끼,santoki_1,pitch,3,G4,A4,1.607143,2.142857,"G4 should be played, but performance plays A4"
+santoki,산토끼,santoki_2,early,13,G4,G4,7.232143,7.500000,G4 ends 0.5 beat too early before C4
+santoki,산토끼,santoki_3,pitch,21,F4,E4,11.250000,11.785714,"F4 should be played, but performance plays E4"

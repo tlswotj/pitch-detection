@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_nabiya_correct_rest,nabiya,나비야,correct_rest,0.576923,0.923077,1,REST,target rest and performance is silent
+silence_nabiya_correct_rest,nabiya,나비야,correct_rest,6.115384,6.461538,1,REST,target rest and performance is silent
+silence_nabiya_correct_rest,nabiya,나비야,correct_rest,12.230768,12.576921,1,REST,target rest and performance is silent
+silence_nabiya_correct_rest,nabiya,나비야,correct_rest,17.192305,17.538459,1,REST,target rest and performance is silent

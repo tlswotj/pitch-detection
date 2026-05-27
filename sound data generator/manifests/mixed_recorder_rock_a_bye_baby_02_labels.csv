@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,67,A5,G5,73.304329,73.304329,0.347826,73.304329,72.956503,0,early boundary by 348 ms
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,18,G4,F#4,14.434779,14.869561,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,56,B5,REST,66.695635,67.565200,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played

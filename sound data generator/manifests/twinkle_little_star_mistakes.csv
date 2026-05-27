@@ -1,0 +1,4 @@
+song_slug,title,mistake_id,kind,target_index,target_note,performance_note,start_s,end_s,description
+twinkle_little_star,작은별,twinkle_little_star_1,pitch,5,A4,G#4,3.000000,3.600000,"A4 should be played, but performance plays G#4"
+twinkle_little_star,작은별,twinkle_little_star_2,late,12,D4,D4,8.400000,8.700000,D4 is held 0.5 beat too long before C4
+twinkle_little_star,작은별,twinkle_little_star_3,pitch,31,G4,A4,21.000000,21.600000,"G4 should be played, but performance plays A4"

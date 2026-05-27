@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_recorder_santoki_02,santoki,산토끼,rhythm,early,25,E4,D4,13.285707,13.285707,0.214286,13.285707,13.071422,0,early boundary by 214 ms
+mixed_recorder_santoki_02,santoki,산토끼,pitch,wrong_note,13,G4,F#4,6.535711,7.071425,0.000000,,,0,wrong note
+mixed_recorder_santoki_02,santoki,산토끼,silence,missing_note,2,E4,REST,0.857142,1.392856,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_02,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played

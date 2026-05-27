@@ -1,0 +1,19 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/silence_twinkle_little_star_correct_rest_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/silence_twinkle_little_star_correct_rest.wav"
+  BPM:       100.000
+  Audio:     44100 Hz, 2 channel(s), 30.29 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            1512
+  Overall accuracy:  1448/1512 (95.8%)
+  Note accuracy:     1388/1438 (96.5%)
+  Rest accuracy:     60/74 (81.1%)
+  Stable accuracy:   1258/1258 (100.0% after 100 ms transitions)
+  Change delay <= 100 ms: 46/46
+  Worst measured change delay: 60.0 ms

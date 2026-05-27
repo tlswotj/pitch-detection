@@ -1,0 +1,801 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_twinkle_little_star_01,twinkle_little_star,작은별,rhythm,late,37,G4,F4,25.080000,25.080000,0.198000,25.080000,25.278000,0,late boundary by 198 ms
+mixed_piano_twinkle_little_star_01,twinkle_little_star,작은별,pitch,wrong_note,6,A4,B4,3.360000,3.960000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_01,twinkle_little_star,작은별,silence,missing_note,27,E4,REST,17.520000,18.120000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_01,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_02,twinkle_little_star,작은별,rhythm,early,19,F4,E4,12.720000,12.720000,0.240000,12.720000,12.480000,0,early boundary by 240 ms
+mixed_piano_twinkle_little_star_02,twinkle_little_star,작은별,pitch,wrong_note,14,C4,A#3,8.760000,9.960000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_02,twinkle_little_star,작은별,silence,missing_note,31,C4,REST,20.280000,20.880000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_02,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_03,twinkle_little_star,작은별,rhythm,late,11,E4,D4,7.560000,7.560000,0.300000,7.560000,7.860000,0,late boundary by 300 ms
+mixed_piano_twinkle_little_star_03,twinkle_little_star,작은별,pitch,wrong_note,45,C4,D4,29.040000,30.240000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_03,twinkle_little_star,작은별,silence,missing_note,38,F4,REST,25.080000,25.680000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_03,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_04,twinkle_little_star,작은별,rhythm,early,13,D4,C4,8.760000,8.760000,0.150000,8.760000,8.610000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_04,twinkle_little_star,작은별,pitch,wrong_note,24,G4,F4,15.720000,16.320000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_04,twinkle_little_star,작은별,silence,missing_note,8,F4,REST,5.160000,5.760000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_04,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_05,twinkle_little_star,작은별,rhythm,late,22,D4,G4,15.120000,15.120000,0.198000,15.120000,15.318000,0,late boundary by 198 ms
+mixed_piano_twinkle_little_star_05,twinkle_little_star,작은별,pitch,wrong_note,45,C4,D4,29.040000,30.240000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_05,twinkle_little_star,작은별,silence,missing_note,35,A4,REST,22.680000,23.280000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_05,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_06,twinkle_little_star,작은별,rhythm,early,34,G4,A4,22.680000,22.680000,0.240000,22.680000,22.440000,0,early boundary by 240 ms
+mixed_piano_twinkle_little_star_06,twinkle_little_star,작은별,pitch,wrong_note,5,A4,A#4,2.760000,3.360000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_06,twinkle_little_star,작은별,silence,missing_note,10,E4,REST,6.360000,6.960000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_06,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_07,twinkle_little_star,작은별,rhythm,late,26,F4,E4,17.520000,17.520000,0.300000,17.520000,17.820000,0,late boundary by 300 ms
+mixed_piano_twinkle_little_star_07,twinkle_little_star,작은별,pitch,wrong_note,5,A4,G#4,2.760000,3.360000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_07,twinkle_little_star,작은별,silence,missing_note,1,C4,REST,0.600000,1.200000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_07,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_08,twinkle_little_star,작은별,rhythm,early,13,D4,C4,8.760000,8.760000,0.150000,8.760000,8.610000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_08,twinkle_little_star,작은별,pitch,wrong_note,35,A4,G4,22.680000,23.280000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_08,twinkle_little_star,작은별,silence,missing_note,33,G4,REST,21.480000,22.080000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_08,twinkle_little_star,작은별,silence,played_in_rest,30,REST,C4,19.920000,20.280000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_09,twinkle_little_star,작은별,rhythm,late,39,F4,E4,26.280000,26.280000,0.198000,26.280000,26.478000,0,late boundary by 198 ms
+mixed_piano_twinkle_little_star_09,twinkle_little_star,작은별,pitch,wrong_note,28,E4,F#4,18.120000,18.720000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_09,twinkle_little_star,작은별,silence,missing_note,34,G4,REST,22.080000,22.680000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_09,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_10,twinkle_little_star,작은별,rhythm,early,22,D4,G4,15.120000,15.120000,0.240000,15.120000,14.880000,0,early boundary by 240 ms
+mixed_piano_twinkle_little_star_10,twinkle_little_star,작은별,pitch,wrong_note,32,C4,D4,20.880000,21.480000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_10,twinkle_little_star,작은별,silence,missing_note,7,G4,REST,3.960000,5.160000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_10,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_11,twinkle_little_star,작은별,rhythm,late,17,G4,F4,11.520000,11.520000,0.300000,11.520000,11.820000,0,late boundary by 300 ms
+mixed_piano_twinkle_little_star_11,twinkle_little_star,작은별,pitch,wrong_note,13,D4,D#4,8.160000,8.760000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_11,twinkle_little_star,작은별,silence,missing_note,43,D4,REST,28.080000,28.680000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_11,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_12,twinkle_little_star,작은별,rhythm,early,36,A4,G4,23.880000,23.880000,0.150000,23.880000,23.730000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_12,twinkle_little_star,작은별,pitch,wrong_note,13,D4,C#4,8.160000,8.760000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_12,twinkle_little_star,작은별,silence,missing_note,24,G4,REST,15.720000,16.320000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_12,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_13,twinkle_little_star,작은별,rhythm,late,32,C4,G4,21.480000,21.480000,0.198000,21.480000,21.678000,0,late boundary by 198 ms
+mixed_piano_twinkle_little_star_13,twinkle_little_star,작은별,pitch,wrong_note,8,F4,G4,5.160000,5.760000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_13,twinkle_little_star,작은별,silence,missing_note,18,F4,REST,11.520000,12.120000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_13,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_14,twinkle_little_star,작은별,rhythm,early,6,A4,G4,3.960000,3.960000,0.240000,3.960000,3.720000,0,early boundary by 240 ms
+mixed_piano_twinkle_little_star_14,twinkle_little_star,작은별,pitch,wrong_note,38,F4,E4,25.080000,25.680000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_14,twinkle_little_star,작은별,silence,missing_note,33,G4,REST,21.480000,22.080000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_14,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_15,twinkle_little_star,작은별,rhythm,late,17,G4,F4,11.520000,11.520000,0.300000,11.520000,11.820000,0,late boundary by 300 ms
+mixed_piano_twinkle_little_star_15,twinkle_little_star,작은별,pitch,wrong_note,38,F4,F#4,25.080000,25.680000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_15,twinkle_little_star,작은별,silence,missing_note,5,A4,REST,2.760000,3.360000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_15,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,rhythm,early,34,G4,A4,22.680000,22.680000,0.150000,22.680000,22.530000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,pitch,wrong_note,25,F4,F#4,16.320000,16.920000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,silence,missing_note,1,C4,REST,0.600000,1.200000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,silence,played_in_rest,30,REST,C4,19.920000,20.280000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_17,twinkle_little_star,작은별,rhythm,late,21,E4,D4,13.920000,13.920000,0.198000,13.920000,14.118000,0,late boundary by 198 ms
+mixed_piano_twinkle_little_star_17,twinkle_little_star,작은별,pitch,wrong_note,33,G4,F#4,21.480000,22.080000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_17,twinkle_little_star,작은별,silence,missing_note,10,E4,REST,6.360000,6.960000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_17,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_18,twinkle_little_star,작은별,rhythm,early,13,D4,C4,8.760000,8.760000,0.240000,8.760000,8.520000,0,early boundary by 240 ms
+mixed_piano_twinkle_little_star_18,twinkle_little_star,작은별,pitch,wrong_note,21,E4,F#4,13.320000,13.920000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_18,twinkle_little_star,작은별,silence,missing_note,29,D4,REST,18.720000,19.920000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_18,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_19,twinkle_little_star,작은별,rhythm,late,4,G4,A4,2.760000,2.760000,0.300000,2.760000,3.060000,0,late boundary by 300 ms
+mixed_piano_twinkle_little_star_19,twinkle_little_star,작은별,pitch,wrong_note,31,C4,D4,20.280000,20.880000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_19,twinkle_little_star,작은별,silence,missing_note,25,F4,REST,16.320000,16.920000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_19,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_piano_twinkle_little_star_20,twinkle_little_star,작은별,rhythm,early,41,E4,D4,27.480000,27.480000,0.150000,27.480000,27.330000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_20,twinkle_little_star,작은별,pitch,wrong_note,7,G4,A4,3.960000,5.160000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_20,twinkle_little_star,작은별,silence,missing_note,33,G4,REST,21.480000,22.080000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_20,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_01,twinkle_little_star,작은별,rhythm,late,28,E4,D4,18.720000,18.720000,0.198000,18.720000,18.918000,0,late boundary by 198 ms
+mixed_recorder_twinkle_little_star_01,twinkle_little_star,작은별,pitch,wrong_note,7,G4,F4,3.960000,5.160000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_01,twinkle_little_star,작은별,silence,missing_note,35,A4,REST,22.680000,23.280000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_01,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_02,twinkle_little_star,작은별,rhythm,early,6,A4,G4,3.960000,3.960000,0.240000,3.960000,3.720000,0,early boundary by 240 ms
+mixed_recorder_twinkle_little_star_02,twinkle_little_star,작은별,pitch,wrong_note,8,F4,E4,5.160000,5.760000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_02,twinkle_little_star,작은별,silence,missing_note,39,F4,REST,25.680000,26.280000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_02,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_03,twinkle_little_star,작은별,rhythm,late,19,F4,E4,12.720000,12.720000,0.300000,12.720000,13.020000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_03,twinkle_little_star,작은별,pitch,wrong_note,9,F4,D#4,5.760000,6.360000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_03,twinkle_little_star,작은별,silence,missing_note,38,F4,REST,25.080000,25.680000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_03,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_04,twinkle_little_star,작은별,rhythm,early,22,D4,G4,15.120000,15.120000,0.150000,15.120000,14.970000,0,early boundary by 150 ms
+mixed_recorder_twinkle_little_star_04,twinkle_little_star,작은별,pitch,wrong_note,24,G4,G#4,15.720000,16.320000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_04,twinkle_little_star,작은별,silence,missing_note,43,D4,REST,28.080000,28.680000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_04,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_05,twinkle_little_star,작은별,rhythm,late,11,E4,D4,7.560000,7.560000,0.198000,7.560000,7.758000,0,late boundary by 198 ms
+mixed_recorder_twinkle_little_star_05,twinkle_little_star,작은별,pitch,wrong_note,18,F4,D#4,11.520000,12.120000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_05,twinkle_little_star,작은별,silence,missing_note,25,F4,REST,16.320000,16.920000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_05,twinkle_little_star,작은별,silence,played_in_rest,30,REST,C4,19.920000,20.280000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_06,twinkle_little_star,작은별,rhythm,early,19,F4,E4,12.720000,12.720000,0.240000,12.720000,12.480000,0,early boundary by 240 ms
+mixed_recorder_twinkle_little_star_06,twinkle_little_star,작은별,pitch,wrong_note,28,E4,D#4,18.120000,18.720000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_06,twinkle_little_star,작은별,silence,missing_note,4,G4,REST,2.160000,2.760000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_06,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_07,twinkle_little_star,작은별,rhythm,late,37,G4,F4,25.080000,25.080000,0.300000,25.080000,25.380000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_07,twinkle_little_star,작은별,pitch,wrong_note,32,C4,B3,20.880000,21.480000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_07,twinkle_little_star,작은별,silence,missing_note,11,E4,REST,6.960000,7.560000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_07,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_08,twinkle_little_star,작은별,rhythm,early,9,F4,E4,6.360000,6.360000,0.150000,6.360000,6.210000,0,early boundary by 150 ms
+mixed_recorder_twinkle_little_star_08,twinkle_little_star,작은별,pitch,wrong_note,31,C4,A#3,20.280000,20.880000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_08,twinkle_little_star,작은별,silence,missing_note,40,E4,REST,26.280000,26.880000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_08,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_09,twinkle_little_star,작은별,rhythm,late,34,G4,A4,22.680000,22.680000,0.198000,22.680000,22.878000,0,late boundary by 198 ms
+mixed_recorder_twinkle_little_star_09,twinkle_little_star,작은별,pitch,wrong_note,5,A4,G#4,2.760000,3.360000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_09,twinkle_little_star,작은별,silence,missing_note,37,G4,REST,23.880000,25.080000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_09,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_10,twinkle_little_star,작은별,rhythm,early,22,D4,G4,15.120000,15.120000,0.240000,15.120000,14.880000,0,early boundary by 240 ms
+mixed_recorder_twinkle_little_star_10,twinkle_little_star,작은별,pitch,wrong_note,3,G4,F#4,1.560000,2.160000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_10,twinkle_little_star,작은별,silence,missing_note,20,E4,REST,12.720000,13.320000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_10,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_11,twinkle_little_star,작은별,rhythm,late,39,F4,E4,26.280000,26.280000,0.300000,26.280000,26.580000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_11,twinkle_little_star,작은별,pitch,wrong_note,18,F4,G4,11.520000,12.120000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_11,twinkle_little_star,작은별,silence,missing_note,41,E4,REST,26.880000,27.480000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_11,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_12,twinkle_little_star,작은별,rhythm,early,11,E4,D4,7.560000,7.560000,0.150000,7.560000,7.410000,0,early boundary by 150 ms
+mixed_recorder_twinkle_little_star_12,twinkle_little_star,작은별,pitch,wrong_note,36,A4,A#4,23.280000,23.880000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_12,twinkle_little_star,작은별,silence,missing_note,14,C4,REST,8.760000,9.960000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_12,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_13,twinkle_little_star,작은별,rhythm,late,32,C4,G4,21.480000,21.480000,0.198000,21.480000,21.678000,0,late boundary by 198 ms
+mixed_recorder_twinkle_little_star_13,twinkle_little_star,작은별,pitch,wrong_note,23,G4,F#4,15.120000,15.720000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_13,twinkle_little_star,작은별,silence,missing_note,37,G4,REST,23.880000,25.080000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_13,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_14,twinkle_little_star,작은별,rhythm,early,24,G4,F4,16.320000,16.320000,0.240000,16.320000,16.080000,0,early boundary by 240 ms
+mixed_recorder_twinkle_little_star_14,twinkle_little_star,작은별,pitch,wrong_note,5,A4,B4,2.760000,3.360000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_14,twinkle_little_star,작은별,silence,missing_note,12,D4,REST,7.560000,8.160000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_14,twinkle_little_star,작은별,silence,played_in_rest,30,REST,C4,19.920000,20.280000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,rhythm,late,41,E4,D4,27.480000,27.480000,0.300000,27.480000,27.780000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,pitch,wrong_note,19,F4,G4,12.120000,12.720000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,silence,missing_note,36,A4,REST,23.280000,23.880000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_16,twinkle_little_star,작은별,rhythm,early,41,E4,D4,27.480000,27.480000,0.150000,27.480000,27.330000,0,early boundary by 150 ms
+mixed_recorder_twinkle_little_star_16,twinkle_little_star,작은별,pitch,wrong_note,29,D4,E4,18.720000,19.920000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_16,twinkle_little_star,작은별,silence,missing_note,31,C4,REST,20.280000,20.880000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_16,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_17,twinkle_little_star,작은별,rhythm,late,13,D4,C4,8.760000,8.760000,0.198000,8.760000,8.958000,0,late boundary by 198 ms
+mixed_recorder_twinkle_little_star_17,twinkle_little_star,작은별,pitch,wrong_note,27,E4,D4,17.520000,18.120000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_17,twinkle_little_star,작은별,silence,missing_note,45,C4,REST,29.040000,30.240000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_17,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_18,twinkle_little_star,작은별,rhythm,early,22,D4,G4,15.120000,15.120000,0.240000,15.120000,14.880000,0,early boundary by 240 ms
+mixed_recorder_twinkle_little_star_18,twinkle_little_star,작은별,pitch,wrong_note,17,G4,F#4,10.920000,11.520000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_18,twinkle_little_star,작은별,silence,missing_note,1,C4,REST,0.600000,1.200000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_18,twinkle_little_star,작은별,silence,played_in_rest,2,REST,G4,1.200000,1.560000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_19,twinkle_little_star,작은별,rhythm,late,32,C4,G4,21.480000,21.480000,0.300000,21.480000,21.780000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_19,twinkle_little_star,작은별,pitch,wrong_note,7,G4,A4,3.960000,5.160000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_19,twinkle_little_star,작은별,silence,missing_note,20,E4,REST,12.720000,13.320000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_19,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played
+mixed_recorder_twinkle_little_star_20,twinkle_little_star,작은별,rhythm,early,37,G4,F4,25.080000,25.080000,0.150000,25.080000,24.930000,0,early boundary by 150 ms
+mixed_recorder_twinkle_little_star_20,twinkle_little_star,작은별,pitch,wrong_note,24,G4,F4,15.720000,16.320000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_20,twinkle_little_star,작은별,silence,missing_note,18,F4,REST,11.520000,12.120000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_20,twinkle_little_star,작은별,silence,played_in_rest,44,REST,C4,28.680000,29.040000,0.000000,,,0,target rest is played
+mixed_piano_airplane_01,airplane,비행기,rhythm,late,3,C4,D4,2.000000,2.000000,0.183333,2.000000,2.183333,0,late boundary by 183 ms
+mixed_piano_airplane_01,airplane,비행기,pitch,wrong_note,26,D4,D#4,16.000001,16.555556,0.000000,,,0,wrong note
+mixed_piano_airplane_01,airplane,비행기,silence,missing_note,13,E4,REST,7.888889,8.444445,0.000000,,,1,target note is omitted
+mixed_piano_airplane_01,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_02,airplane,비행기,rhythm,early,24,D4,E4,15.444445,15.444445,0.222222,15.444445,15.222223,0,early boundary by 222 ms
+mixed_piano_airplane_02,airplane,비행기,pitch,wrong_note,6,E4,D4,3.111111,3.666667,0.000000,,,0,wrong note
+mixed_piano_airplane_02,airplane,비행기,silence,missing_note,15,E4,REST,9.555556,10.111112,0.000000,,,1,target note is omitted
+mixed_piano_airplane_02,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_03,airplane,비행기,rhythm,late,22,E4,D4,14.333334,14.333334,0.277778,14.333334,14.611112,0,late boundary by 278 ms
+mixed_piano_airplane_03,airplane,비행기,pitch,wrong_note,9,D4,C#4,5.111111,5.666667,0.000000,,,0,wrong note
+mixed_piano_airplane_03,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_piano_airplane_03,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_04,airplane,비행기,rhythm,early,24,D4,E4,15.444445,15.444445,0.138889,15.444445,15.305556,0,early boundary by 139 ms
+mixed_piano_airplane_04,airplane,비행기,pitch,wrong_note,5,E4,D4,2.555556,3.111111,0.000000,,,0,wrong note
+mixed_piano_airplane_04,airplane,비행기,silence,missing_note,21,E4,REST,12.666667,13.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_04,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_airplane_05,airplane,비행기,rhythm,late,15,E4,D4,10.111112,10.111112,0.183333,10.111112,10.294445,0,late boundary by 183 ms
+mixed_piano_airplane_05,airplane,비행기,pitch,wrong_note,10,D4,C4,5.666667,6.222223,0.000000,,,0,wrong note
+mixed_piano_airplane_05,airplane,비행기,silence,missing_note,4,D4,REST,2.000000,2.555556,0.000000,,,1,target note is omitted
+mixed_piano_airplane_05,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_06,airplane,비행기,rhythm,early,2,D4,C4,1.444445,1.444445,0.222222,1.444445,1.222222,0,early boundary by 222 ms
+mixed_piano_airplane_06,airplane,비행기,pitch,wrong_note,17,C4,B3,10.666667,11.222223,0.000000,,,0,wrong note
+mixed_piano_airplane_06,airplane,비행기,silence,missing_note,4,D4,REST,2.000000,2.555556,0.000000,,,1,target note is omitted
+mixed_piano_airplane_06,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_piano_airplane_07,airplane,비행기,rhythm,late,16,D4,C4,10.666667,10.666667,0.277778,10.666667,10.944445,0,late boundary by 278 ms
+mixed_piano_airplane_07,airplane,비행기,pitch,wrong_note,13,E4,F4,7.888889,8.444445,0.000000,,,0,wrong note
+mixed_piano_airplane_07,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_piano_airplane_07,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_airplane_08,airplane,비행기,rhythm,early,15,E4,D4,10.111112,10.111112,0.138889,10.111112,9.972223,0,early boundary by 139 ms
+mixed_piano_airplane_08,airplane,비행기,pitch,wrong_note,12,E4,F#4,7.333334,7.888889,0.000000,,,0,wrong note
+mixed_piano_airplane_08,airplane,비행기,silence,missing_note,4,D4,REST,2.000000,2.555556,0.000000,,,1,target note is omitted
+mixed_piano_airplane_08,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_09,airplane,비행기,rhythm,late,24,D4,E4,15.444445,15.444445,0.183333,15.444445,15.627779,0,late boundary by 183 ms
+mixed_piano_airplane_09,airplane,비행기,pitch,wrong_note,0,E4,D#4,0.000000,0.555556,0.000000,,,0,wrong note
+mixed_piano_airplane_09,airplane,비행기,silence,missing_note,2,D4,REST,0.888889,1.444445,0.000000,,,1,target note is omitted
+mixed_piano_airplane_09,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_piano_airplane_10,airplane,비행기,rhythm,early,11,D4,E4,7.333334,7.333334,0.222222,7.333334,7.111111,0,early boundary by 222 ms
+mixed_piano_airplane_10,airplane,비행기,pitch,wrong_note,4,D4,C4,2.000000,2.555556,0.000000,,,0,wrong note
+mixed_piano_airplane_10,airplane,비행기,silence,missing_note,17,C4,REST,10.666667,11.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_10,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_11,airplane,비행기,rhythm,late,3,C4,D4,2.000000,2.000000,0.277778,2.000000,2.277778,0,late boundary by 278 ms
+mixed_piano_airplane_11,airplane,비행기,pitch,wrong_note,23,D4,D#4,14.333334,14.888890,0.000000,,,0,wrong note
+mixed_piano_airplane_11,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_piano_airplane_11,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_airplane_12,airplane,비행기,rhythm,early,24,D4,E4,15.444445,15.444445,0.138889,15.444445,15.305556,0,early boundary by 139 ms
+mixed_piano_airplane_12,airplane,비행기,pitch,wrong_note,18,D4,D#4,11.222223,11.777778,0.000000,,,0,wrong note
+mixed_piano_airplane_12,airplane,비행기,silence,missing_note,22,E4,REST,13.222223,14.333334,0.000000,,,1,target note is omitted
+mixed_piano_airplane_12,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_piano_airplane_13,airplane,비행기,rhythm,late,15,E4,D4,10.111112,10.111112,0.183333,10.111112,10.294445,0,late boundary by 183 ms
+mixed_piano_airplane_13,airplane,비행기,pitch,wrong_note,12,E4,D#4,7.333334,7.888889,0.000000,,,0,wrong note
+mixed_piano_airplane_13,airplane,비행기,silence,missing_note,3,C4,REST,1.444445,2.000000,0.000000,,,1,target note is omitted
+mixed_piano_airplane_13,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_14,airplane,비행기,rhythm,early,25,E4,D4,16.000001,16.000001,0.222222,16.000001,15.777779,0,early boundary by 222 ms
+mixed_piano_airplane_14,airplane,비행기,pitch,wrong_note,17,C4,A#3,10.666667,11.222223,0.000000,,,0,wrong note
+mixed_piano_airplane_14,airplane,비행기,silence,missing_note,21,E4,REST,12.666667,13.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_14,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played
+mixed_piano_airplane_15,airplane,비행기,rhythm,late,4,D4,E4,2.555556,2.555556,0.277778,2.555556,2.833333,0,late boundary by 278 ms
+mixed_piano_airplane_15,airplane,비행기,pitch,wrong_note,9,D4,C#4,5.111111,5.666667,0.000000,,,0,wrong note
+mixed_piano_airplane_15,airplane,비행기,silence,missing_note,21,E4,REST,12.666667,13.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_15,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_airplane_16,airplane,비행기,rhythm,early,2,D4,C4,1.444445,1.444445,0.138889,1.444445,1.305556,0,early boundary by 139 ms
+mixed_piano_airplane_16,airplane,비행기,pitch,wrong_note,0,E4,D4,0.000000,0.555556,0.000000,,,0,wrong note
+mixed_piano_airplane_16,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_piano_airplane_16,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_airplane_17,airplane,비행기,rhythm,late,3,C4,D4,2.000000,2.000000,0.183333,2.000000,2.183333,0,late boundary by 183 ms
+mixed_piano_airplane_17,airplane,비행기,pitch,wrong_note,5,E4,F#4,2.555556,3.111111,0.000000,,,0,wrong note
+mixed_piano_airplane_17,airplane,비행기,silence,missing_note,21,E4,REST,12.666667,13.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_17,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played
+mixed_piano_airplane_18,airplane,비행기,rhythm,early,24,D4,E4,15.444445,15.444445,0.222222,15.444445,15.222223,0,early boundary by 222 ms
+mixed_piano_airplane_18,airplane,비행기,pitch,wrong_note,21,E4,D4,12.666667,13.222223,0.000000,,,0,wrong note
+mixed_piano_airplane_18,airplane,비행기,silence,missing_note,12,E4,REST,7.333334,7.888889,0.000000,,,1,target note is omitted
+mixed_piano_airplane_18,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_piano_airplane_19,airplane,비행기,rhythm,late,22,E4,D4,14.333334,14.333334,0.277778,14.333334,14.611112,0,late boundary by 278 ms
+mixed_piano_airplane_19,airplane,비행기,pitch,wrong_note,11,D4,C#4,6.222223,7.333334,0.000000,,,0,wrong note
+mixed_piano_airplane_19,airplane,비행기,silence,missing_note,17,C4,REST,10.666667,11.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_19,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_piano_airplane_20,airplane,비행기,rhythm,early,11,D4,E4,7.333334,7.333334,0.138889,7.333334,7.194445,0,early boundary by 139 ms
+mixed_piano_airplane_20,airplane,비행기,pitch,wrong_note,25,E4,F#4,15.444445,16.000001,0.000000,,,0,wrong note
+mixed_piano_airplane_20,airplane,비행기,silence,missing_note,21,E4,REST,12.666667,13.222223,0.000000,,,1,target note is omitted
+mixed_piano_airplane_20,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_01,airplane,비행기,rhythm,late,16,D4,C4,10.666667,10.666667,0.183333,10.666667,10.850001,0,late boundary by 183 ms
+mixed_recorder_airplane_01,airplane,비행기,pitch,wrong_note,2,D4,C4,0.888889,1.444445,0.000000,,,0,wrong note
+mixed_recorder_airplane_01,airplane,비행기,silence,missing_note,6,E4,REST,3.111111,3.666667,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_01,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_recorder_airplane_02,airplane,비행기,rhythm,early,22,E4,D4,14.333334,14.333334,0.222222,14.333334,14.111112,0,early boundary by 222 ms
+mixed_recorder_airplane_02,airplane,비행기,pitch,wrong_note,0,E4,D#4,0.000000,0.555556,0.000000,,,0,wrong note
+mixed_recorder_airplane_02,airplane,비행기,silence,missing_note,28,C4,REST,16.888890,18.000001,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_02,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_03,airplane,비행기,rhythm,late,3,C4,D4,2.000000,2.000000,0.277778,2.000000,2.277778,0,late boundary by 278 ms
+mixed_recorder_airplane_03,airplane,비행기,pitch,wrong_note,28,C4,B3,16.888890,18.000001,0.000000,,,0,wrong note
+mixed_recorder_airplane_03,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_03,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_04,airplane,비행기,rhythm,early,2,D4,C4,1.444445,1.444445,0.138889,1.444445,1.305556,0,early boundary by 139 ms
+mixed_recorder_airplane_04,airplane,비행기,pitch,wrong_note,22,E4,D#4,13.222223,14.333334,0.000000,,,0,wrong note
+mixed_recorder_airplane_04,airplane,비행기,silence,missing_note,12,E4,REST,7.333334,7.888889,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_04,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_05,airplane,비행기,rhythm,late,4,D4,E4,2.555556,2.555556,0.183333,2.555556,2.738889,0,late boundary by 183 ms
+mixed_recorder_airplane_05,airplane,비행기,pitch,wrong_note,9,D4,E4,5.111111,5.666667,0.000000,,,0,wrong note
+mixed_recorder_airplane_05,airplane,비행기,silence,missing_note,20,E4,REST,12.111112,12.666667,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_05,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_06,airplane,비행기,rhythm,early,15,E4,D4,10.111112,10.111112,0.222222,10.111112,9.888889,0,early boundary by 222 ms
+mixed_recorder_airplane_06,airplane,비행기,pitch,wrong_note,0,E4,F#4,0.000000,0.555556,0.000000,,,0,wrong note
+mixed_recorder_airplane_06,airplane,비행기,silence,missing_note,24,D4,REST,14.888890,15.444445,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_06,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_recorder_airplane_07,airplane,비행기,rhythm,late,16,D4,C4,10.666667,10.666667,0.277778,10.666667,10.944445,0,late boundary by 278 ms
+mixed_recorder_airplane_07,airplane,비행기,pitch,wrong_note,4,D4,C#4,2.000000,2.555556,0.000000,,,0,wrong note
+mixed_recorder_airplane_07,airplane,비행기,silence,missing_note,22,E4,REST,13.222223,14.333334,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_07,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_08,airplane,비행기,rhythm,early,4,D4,E4,2.555556,2.555556,0.138889,2.555556,2.416667,0,early boundary by 139 ms
+mixed_recorder_airplane_08,airplane,비행기,pitch,wrong_note,14,E4,D#4,8.444445,9.555556,0.000000,,,0,wrong note
+mixed_recorder_airplane_08,airplane,비행기,silence,missing_note,2,D4,REST,0.888889,1.444445,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_08,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_09,airplane,비행기,rhythm,late,11,D4,E4,7.333334,7.333334,0.183333,7.333334,7.516667,0,late boundary by 183 ms
+mixed_recorder_airplane_09,airplane,비행기,pitch,wrong_note,24,D4,C#4,14.888890,15.444445,0.000000,,,0,wrong note
+mixed_recorder_airplane_09,airplane,비행기,silence,missing_note,7,E4,REST,3.666667,4.777778,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_09,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_10,airplane,비행기,rhythm,early,15,E4,D4,10.111112,10.111112,0.222222,10.111112,9.888889,0,early boundary by 222 ms
+mixed_recorder_airplane_10,airplane,비행기,pitch,wrong_note,7,E4,F4,3.666667,4.777778,0.000000,,,0,wrong note
+mixed_recorder_airplane_10,airplane,비행기,silence,missing_note,28,C4,REST,16.888890,18.000001,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_10,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_recorder_airplane_11,airplane,비행기,rhythm,late,4,D4,E4,2.555556,2.555556,0.277778,2.555556,2.833333,0,late boundary by 278 ms
+mixed_recorder_airplane_11,airplane,비행기,pitch,wrong_note,9,D4,C4,5.111111,5.666667,0.000000,,,0,wrong note
+mixed_recorder_airplane_11,airplane,비행기,silence,missing_note,22,E4,REST,13.222223,14.333334,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_11,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_recorder_airplane_12,airplane,비행기,rhythm,early,11,D4,E4,7.333334,7.333334,0.138889,7.333334,7.194445,0,early boundary by 139 ms
+mixed_recorder_airplane_12,airplane,비행기,pitch,wrong_note,20,E4,D#4,12.111112,12.666667,0.000000,,,0,wrong note
+mixed_recorder_airplane_12,airplane,비행기,silence,missing_note,28,C4,REST,16.888890,18.000001,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_12,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_13,airplane,비행기,rhythm,late,4,D4,E4,2.555556,2.555556,0.183333,2.555556,2.738889,0,late boundary by 183 ms
+mixed_recorder_airplane_13,airplane,비행기,pitch,wrong_note,18,D4,E4,11.222223,11.777778,0.000000,,,0,wrong note
+mixed_recorder_airplane_13,airplane,비행기,silence,missing_note,2,D4,REST,0.888889,1.444445,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_13,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played
+mixed_recorder_airplane_14,airplane,비행기,rhythm,early,22,E4,D4,14.333334,14.333334,0.222222,14.333334,14.111112,0,early boundary by 222 ms
+mixed_recorder_airplane_14,airplane,비행기,pitch,wrong_note,16,D4,E4,10.111112,10.666667,0.000000,,,0,wrong note
+mixed_recorder_airplane_14,airplane,비행기,silence,missing_note,0,E4,REST,0.000000,0.555556,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_14,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_15,airplane,비행기,rhythm,late,17,C4,D4,11.222223,11.222223,0.277778,11.222223,11.500001,0,late boundary by 278 ms
+mixed_recorder_airplane_15,airplane,비행기,pitch,wrong_note,25,E4,D#4,15.444445,16.000001,0.000000,,,0,wrong note
+mixed_recorder_airplane_15,airplane,비행기,silence,missing_note,0,E4,REST,0.000000,0.555556,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_15,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played
+mixed_recorder_airplane_16,airplane,비행기,rhythm,early,15,E4,D4,10.111112,10.111112,0.138889,10.111112,9.972223,0,early boundary by 139 ms
+mixed_recorder_airplane_16,airplane,비행기,pitch,wrong_note,25,E4,D#4,15.444445,16.000001,0.000000,,,0,wrong note
+mixed_recorder_airplane_16,airplane,비행기,silence,missing_note,18,D4,REST,11.222223,11.777778,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_16,airplane,비행기,silence,played_in_rest,8,REST,D4,4.777778,5.111111,0.000000,,,0,target rest is played
+mixed_recorder_airplane_17,airplane,비행기,rhythm,late,24,D4,E4,15.444445,15.444445,0.183333,15.444445,15.627779,0,late boundary by 183 ms
+mixed_recorder_airplane_17,airplane,비행기,pitch,wrong_note,13,E4,D#4,7.888889,8.444445,0.000000,,,0,wrong note
+mixed_recorder_airplane_17,airplane,비행기,silence,missing_note,18,D4,REST,11.222223,11.777778,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_17,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played
+mixed_recorder_airplane_18,airplane,비행기,rhythm,early,4,D4,E4,2.555556,2.555556,0.222222,2.555556,2.333333,0,early boundary by 222 ms
+mixed_recorder_airplane_18,airplane,비행기,pitch,wrong_note,24,D4,D#4,14.888890,15.444445,0.000000,,,0,wrong note
+mixed_recorder_airplane_18,airplane,비행기,silence,missing_note,28,C4,REST,16.888890,18.000001,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_18,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_19,airplane,비행기,rhythm,late,16,D4,C4,10.666667,10.666667,0.277778,10.666667,10.944445,0,late boundary by 278 ms
+mixed_recorder_airplane_19,airplane,비행기,pitch,wrong_note,22,E4,F#4,13.222223,14.333334,0.000000,,,0,wrong note
+mixed_recorder_airplane_19,airplane,비행기,silence,missing_note,18,D4,REST,11.222223,11.777778,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_19,airplane,비행기,silence,played_in_rest,27,REST,C4,16.555556,16.888890,0.000000,,,0,target rest is played
+mixed_recorder_airplane_20,airplane,비행기,rhythm,early,25,E4,D4,16.000001,16.000001,0.138889,16.000001,15.861112,0,early boundary by 139 ms
+mixed_recorder_airplane_20,airplane,비행기,pitch,wrong_note,16,D4,C4,10.111112,10.666667,0.000000,,,0,wrong note
+mixed_recorder_airplane_20,airplane,비행기,silence,missing_note,22,E4,REST,13.222223,14.333334,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_20,airplane,비행기,silence,played_in_rest,19,REST,E4,11.777778,12.111112,0.000000,,,0,target rest is played
+mixed_piano_nabiya_01,nabiya,나비야,rhythm,late,27,E4,G4,16.038459,16.038459,0.190385,16.038459,16.228844,0,late boundary by 190 ms
+mixed_piano_nabiya_01,nabiya,나비야,pitch,wrong_note,16,G4,A4,8.769230,9.923076,0.000000,,,0,wrong note
+mixed_piano_nabiya_01,nabiya,나비야,silence,missing_note,0,G4,REST,0.000000,0.576923,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_01,nabiya,나비야,silence,played_in_rest,21,REST,F4,12.230768,12.576921,0.000000,,,0,target rest is played
+mixed_piano_nabiya_02,nabiya,나비야,rhythm,early,12,E4,F4,7.038461,7.038461,0.230769,7.038461,6.807691,0,early boundary by 231 ms
+mixed_piano_nabiya_02,nabiya,나비야,pitch,wrong_note,28,G4,G#4,16.038459,16.615382,0.000000,,,0,wrong note
+mixed_piano_nabiya_02,nabiya,나비야,silence,missing_note,26,C4,REST,14.884613,15.461536,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_02,nabiya,나비야,silence,played_in_rest,21,REST,F4,12.230768,12.576921,0.000000,,,0,target rest is played
+mixed_piano_nabiya_03,nabiya,나비야,rhythm,late,27,E4,G4,16.038459,16.038459,0.288461,16.038459,16.326921,0,late boundary by 288 ms
+mixed_piano_nabiya_03,nabiya,나비야,pitch,wrong_note,23,D4,C4,13.153844,13.730767,0.000000,,,0,wrong note
+mixed_piano_nabiya_03,nabiya,나비야,silence,missing_note,8,D4,REST,4.384615,4.961538,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_03,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_04,nabiya,나비야,rhythm,early,22,F4,D4,13.153844,13.153844,0.144231,13.153844,13.009614,0,early boundary by 144 ms
+mixed_piano_nabiya_04,nabiya,나비야,pitch,wrong_note,6,D4,E4,3.230769,3.807692,0.000000,,,0,wrong note
+mixed_piano_nabiya_04,nabiya,나비야,silence,missing_note,29,G4,REST,16.615382,17.192305,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_04,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_piano_nabiya_05,nabiya,나비야,rhythm,late,22,F4,D4,13.153844,13.153844,0.190385,13.153844,13.344229,0,late boundary by 190 ms
+mixed_piano_nabiya_05,nabiya,나비야,pitch,wrong_note,25,D4,C4,14.307690,14.884613,0.000000,,,0,wrong note
+mixed_piano_nabiya_05,nabiya,나비야,silence,missing_note,12,E4,REST,6.461538,7.038461,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_05,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_piano_nabiya_06,nabiya,나비야,rhythm,early,8,D4,C4,4.961538,4.961538,0.230769,4.961538,4.730769,0,early boundary by 231 ms
+mixed_piano_nabiya_06,nabiya,나비야,pitch,wrong_note,26,C4,D4,14.884613,15.461536,0.000000,,,0,wrong note
+mixed_piano_nabiya_06,nabiya,나비야,silence,missing_note,14,G4,REST,7.615384,8.192307,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_06,nabiya,나비야,silence,played_in_rest,21,REST,F4,12.230768,12.576921,0.000000,,,0,target rest is played
+mixed_piano_nabiya_07,nabiya,나비야,rhythm,late,26,C4,E4,15.461536,15.461536,0.288461,15.461536,15.749998,0,late boundary by 288 ms
+mixed_piano_nabiya_07,nabiya,나비야,pitch,wrong_note,20,E4,D#4,11.653845,12.230768,0.000000,,,0,wrong note
+mixed_piano_nabiya_07,nabiya,나비야,silence,missing_note,24,D4,REST,13.730767,14.307690,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_07,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_08,nabiya,나비야,rhythm,early,22,F4,D4,13.153844,13.153844,0.144231,13.153844,13.009614,0,early boundary by 144 ms
+mixed_piano_nabiya_08,nabiya,나비야,pitch,wrong_note,15,G4,G#4,8.192307,8.769230,0.000000,,,0,wrong note
+mixed_piano_nabiya_08,nabiya,나비야,silence,missing_note,25,D4,REST,14.307690,14.884613,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_08,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_piano_nabiya_09,nabiya,나비야,rhythm,late,27,E4,G4,16.038459,16.038459,0.190385,16.038459,16.228844,0,late boundary by 190 ms
+mixed_piano_nabiya_09,nabiya,나비야,pitch,wrong_note,15,G4,F4,8.192307,8.769230,0.000000,,,0,wrong note
+mixed_piano_nabiya_09,nabiya,나비야,silence,missing_note,24,D4,REST,13.730767,14.307690,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_09,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_piano_nabiya_10,nabiya,나비야,rhythm,early,17,G4,E4,10.499999,10.499999,0.230769,10.499999,10.269229,0,early boundary by 231 ms
+mixed_piano_nabiya_10,nabiya,나비야,pitch,wrong_note,4,E4,F#4,2.076923,2.653846,0.000000,,,0,wrong note
+mixed_piano_nabiya_10,nabiya,나비야,silence,missing_note,25,D4,REST,14.307690,14.884613,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_10,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_piano_nabiya_11,nabiya,나비야,rhythm,late,22,F4,D4,13.153844,13.153844,0.288461,13.153844,13.442306,0,late boundary by 288 ms
+mixed_piano_nabiya_11,nabiya,나비야,pitch,wrong_note,15,G4,F4,8.192307,8.769230,0.000000,,,0,wrong note
+mixed_piano_nabiya_11,nabiya,나비야,silence,missing_note,18,E4,REST,10.499999,11.076922,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_11,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_piano_nabiya_12,nabiya,나비야,rhythm,early,17,G4,E4,10.499999,10.499999,0.144231,10.499999,10.355768,0,early boundary by 144 ms
+mixed_piano_nabiya_12,nabiya,나비야,pitch,wrong_note,13,F4,G4,7.038461,7.615384,0.000000,,,0,wrong note
+mixed_piano_nabiya_12,nabiya,나비야,silence,missing_note,27,E4,REST,15.461536,16.038459,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_12,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_piano_nabiya_13,nabiya,나비야,rhythm,late,17,G4,E4,10.499999,10.499999,0.190385,10.499999,10.690383,0,late boundary by 190 ms
+mixed_piano_nabiya_13,nabiya,나비야,pitch,wrong_note,24,D4,D#4,13.730767,14.307690,0.000000,,,0,wrong note
+mixed_piano_nabiya_13,nabiya,나비야,silence,missing_note,5,F4,REST,2.653846,3.230769,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_13,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_14,nabiya,나비야,rhythm,early,26,C4,E4,15.461536,15.461536,0.230769,15.461536,15.230767,0,early boundary by 231 ms
+mixed_piano_nabiya_14,nabiya,나비야,pitch,wrong_note,8,D4,D#4,4.384615,4.961538,0.000000,,,0,wrong note
+mixed_piano_nabiya_14,nabiya,나비야,silence,missing_note,5,F4,REST,2.653846,3.230769,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_14,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_15,nabiya,나비야,rhythm,late,9,C4,D4,5.538461,5.538461,0.288461,5.538461,5.826922,0,late boundary by 288 ms
+mixed_piano_nabiya_15,nabiya,나비야,pitch,wrong_note,23,D4,C#4,13.153844,13.730767,0.000000,,,0,wrong note
+mixed_piano_nabiya_15,nabiya,나비야,silence,missing_note,12,E4,REST,6.461538,7.038461,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_15,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_16,nabiya,나비야,rhythm,early,27,E4,G4,16.038459,16.038459,0.144231,16.038459,15.894229,0,early boundary by 144 ms
+mixed_piano_nabiya_16,nabiya,나비야,pitch,wrong_note,22,F4,D#4,12.576921,13.153844,0.000000,,,0,wrong note
+mixed_piano_nabiya_16,nabiya,나비야,silence,missing_note,5,F4,REST,2.653846,3.230769,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_16,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_17,nabiya,나비야,rhythm,late,9,C4,D4,5.538461,5.538461,0.190385,5.538461,5.728845,0,late boundary by 190 ms
+mixed_piano_nabiya_17,nabiya,나비야,pitch,wrong_note,19,E4,D4,11.076922,11.653845,0.000000,,,0,wrong note
+mixed_piano_nabiya_17,nabiya,나비야,silence,missing_note,29,G4,REST,16.615382,17.192305,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_17,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_piano_nabiya_18,nabiya,나비야,rhythm,early,27,E4,G4,16.038459,16.038459,0.230769,16.038459,15.807690,0,early boundary by 231 ms
+mixed_piano_nabiya_18,nabiya,나비야,pitch,wrong_note,8,D4,C#4,4.384615,4.961538,0.000000,,,0,wrong note
+mixed_piano_nabiya_18,nabiya,나비야,silence,missing_note,29,G4,REST,16.615382,17.192305,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_18,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_piano_nabiya_19,nabiya,나비야,rhythm,late,17,G4,E4,10.499999,10.499999,0.288461,10.499999,10.788460,0,late boundary by 288 ms
+mixed_piano_nabiya_19,nabiya,나비야,pitch,wrong_note,5,F4,D#4,2.653846,3.230769,0.000000,,,0,wrong note
+mixed_piano_nabiya_19,nabiya,나비야,silence,missing_note,24,D4,REST,13.730767,14.307690,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_19,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_piano_nabiya_20,nabiya,나비야,rhythm,early,12,E4,F4,7.038461,7.038461,0.144231,7.038461,6.894230,0,early boundary by 144 ms
+mixed_piano_nabiya_20,nabiya,나비야,pitch,wrong_note,28,G4,G#4,16.038459,16.615382,0.000000,,,0,wrong note
+mixed_piano_nabiya_20,nabiya,나비야,silence,missing_note,5,F4,REST,2.653846,3.230769,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_20,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_01,nabiya,나비야,rhythm,late,9,C4,D4,5.538461,5.538461,0.190385,5.538461,5.728845,0,late boundary by 190 ms
+mixed_recorder_nabiya_01,nabiya,나비야,pitch,wrong_note,2,E4,D4,0.923077,1.500000,0.000000,,,0,wrong note
+mixed_recorder_nabiya_01,nabiya,나비야,silence,missing_note,12,E4,REST,6.461538,7.038461,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_01,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_02,nabiya,나비야,rhythm,early,26,C4,E4,15.461536,15.461536,0.230769,15.461536,15.230767,0,early boundary by 231 ms
+mixed_recorder_nabiya_02,nabiya,나비야,pitch,wrong_note,14,G4,G#4,7.615384,8.192307,0.000000,,,0,wrong note
+mixed_recorder_nabiya_02,nabiya,나비야,silence,missing_note,17,G4,REST,9.923076,10.499999,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_02,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_03,nabiya,나비야,rhythm,late,13,F4,G4,7.615384,7.615384,0.288461,7.615384,7.903845,0,late boundary by 288 ms
+mixed_recorder_nabiya_03,nabiya,나비야,pitch,wrong_note,15,G4,F4,8.192307,8.769230,0.000000,,,0,wrong note
+mixed_recorder_nabiya_03,nabiya,나비야,silence,missing_note,19,E4,REST,11.076922,11.653845,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_03,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_04,nabiya,나비야,rhythm,early,13,F4,G4,7.615384,7.615384,0.144231,7.615384,7.471153,0,early boundary by 144 ms
+mixed_recorder_nabiya_04,nabiya,나비야,pitch,wrong_note,18,E4,D4,10.499999,11.076922,0.000000,,,0,wrong note
+mixed_recorder_nabiya_04,nabiya,나비야,silence,missing_note,8,D4,REST,4.384615,4.961538,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_04,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_05,nabiya,나비야,rhythm,late,12,E4,F4,7.038461,7.038461,0.190385,7.038461,7.228845,0,late boundary by 190 ms
+mixed_recorder_nabiya_05,nabiya,나비야,pitch,wrong_note,27,E4,F4,15.461536,16.038459,0.000000,,,0,wrong note
+mixed_recorder_nabiya_05,nabiya,나비야,silence,missing_note,14,G4,REST,7.615384,8.192307,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_05,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_06,nabiya,나비야,rhythm,early,12,E4,F4,7.038461,7.038461,0.230769,7.038461,6.807691,0,early boundary by 231 ms
+mixed_recorder_nabiya_06,nabiya,나비야,pitch,wrong_note,9,C4,B3,4.961538,5.538461,0.000000,,,0,wrong note
+mixed_recorder_nabiya_06,nabiya,나비야,silence,missing_note,4,E4,REST,2.076923,2.653846,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_06,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_07,nabiya,나비야,rhythm,late,8,D4,C4,4.961538,4.961538,0.288461,4.961538,5.249999,0,late boundary by 288 ms
+mixed_recorder_nabiya_07,nabiya,나비야,pitch,wrong_note,10,D4,C#4,5.538461,6.115384,0.000000,,,0,wrong note
+mixed_recorder_nabiya_07,nabiya,나비야,silence,missing_note,5,F4,REST,2.653846,3.230769,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_07,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_08,nabiya,나비야,rhythm,early,25,D4,C4,14.884613,14.884613,0.144231,14.884613,14.740383,0,early boundary by 144 ms
+mixed_recorder_nabiya_08,nabiya,나비야,pitch,wrong_note,4,E4,F4,2.076923,2.653846,0.000000,,,0,wrong note
+mixed_recorder_nabiya_08,nabiya,나비야,silence,missing_note,7,D4,REST,3.807692,4.384615,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_08,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_09,nabiya,나비야,rhythm,late,22,F4,D4,13.153844,13.153844,0.190385,13.153844,13.344229,0,late boundary by 190 ms
+mixed_recorder_nabiya_09,nabiya,나비야,pitch,wrong_note,19,E4,D4,11.076922,11.653845,0.000000,,,0,wrong note
+mixed_recorder_nabiya_09,nabiya,나비야,silence,missing_note,9,C4,REST,4.961538,5.538461,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_09,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_10,nabiya,나비야,rhythm,early,8,D4,C4,4.961538,4.961538,0.230769,4.961538,4.730769,0,early boundary by 231 ms
+mixed_recorder_nabiya_10,nabiya,나비야,pitch,wrong_note,3,E4,D4,1.500000,2.076923,0.000000,,,0,wrong note
+mixed_recorder_nabiya_10,nabiya,나비야,silence,missing_note,14,G4,REST,7.615384,8.192307,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_10,nabiya,나비야,silence,played_in_rest,21,REST,F4,12.230768,12.576921,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_11,nabiya,나비야,rhythm,late,22,F4,D4,13.153844,13.153844,0.288461,13.153844,13.442306,0,late boundary by 288 ms
+mixed_recorder_nabiya_11,nabiya,나비야,pitch,wrong_note,24,D4,E4,13.730767,14.307690,0.000000,,,0,wrong note
+mixed_recorder_nabiya_11,nabiya,나비야,silence,missing_note,8,D4,REST,4.384615,4.961538,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_11,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_12,nabiya,나비야,rhythm,early,25,D4,C4,14.884613,14.884613,0.144231,14.884613,14.740383,0,early boundary by 144 ms
+mixed_recorder_nabiya_12,nabiya,나비야,pitch,wrong_note,9,C4,C#4,4.961538,5.538461,0.000000,,,0,wrong note
+mixed_recorder_nabiya_12,nabiya,나비야,silence,missing_note,31,C5,REST,17.538459,18.692305,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_12,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_13,nabiya,나비야,rhythm,late,8,D4,C4,4.961538,4.961538,0.190385,4.961538,5.151922,0,late boundary by 190 ms
+mixed_recorder_nabiya_13,nabiya,나비야,pitch,wrong_note,28,G4,F#4,16.038459,16.615382,0.000000,,,0,wrong note
+mixed_recorder_nabiya_13,nabiya,나비야,silence,missing_note,10,D4,REST,5.538461,6.115384,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_13,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_14,nabiya,나비야,rhythm,early,9,C4,D4,5.538461,5.538461,0.230769,5.538461,5.307692,0,early boundary by 231 ms
+mixed_recorder_nabiya_14,nabiya,나비야,pitch,wrong_note,5,F4,G4,2.653846,3.230769,0.000000,,,0,wrong note
+mixed_recorder_nabiya_14,nabiya,나비야,silence,missing_note,3,E4,REST,1.500000,2.076923,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_14,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_15,nabiya,나비야,rhythm,late,5,F4,D4,3.230769,3.230769,0.288461,3.230769,3.519230,0,late boundary by 288 ms
+mixed_recorder_nabiya_15,nabiya,나비야,pitch,wrong_note,22,F4,D#4,12.576921,13.153844,0.000000,,,0,wrong note
+mixed_recorder_nabiya_15,nabiya,나비야,silence,missing_note,18,E4,REST,10.499999,11.076922,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_15,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_16,nabiya,나비야,rhythm,early,5,F4,D4,3.230769,3.230769,0.144231,3.230769,3.086538,0,early boundary by 144 ms
+mixed_recorder_nabiya_16,nabiya,나비야,pitch,wrong_note,29,G4,G#4,16.615382,17.192305,0.000000,,,0,wrong note
+mixed_recorder_nabiya_16,nabiya,나비야,silence,missing_note,23,D4,REST,13.153844,13.730767,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_16,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_17,nabiya,나비야,rhythm,late,9,C4,D4,5.538461,5.538461,0.190385,5.538461,5.728845,0,late boundary by 190 ms
+mixed_recorder_nabiya_17,nabiya,나비야,pitch,wrong_note,22,F4,G4,12.576921,13.153844,0.000000,,,0,wrong note
+mixed_recorder_nabiya_17,nabiya,나비야,silence,missing_note,29,G4,REST,16.615382,17.192305,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_17,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_18,nabiya,나비야,rhythm,early,26,C4,E4,15.461536,15.461536,0.230769,15.461536,15.230767,0,early boundary by 231 ms
+mixed_recorder_nabiya_18,nabiya,나비야,pitch,wrong_note,6,D4,D#4,3.230769,3.807692,0.000000,,,0,wrong note
+mixed_recorder_nabiya_18,nabiya,나비야,silence,missing_note,23,D4,REST,13.153844,13.730767,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_18,nabiya,나비야,silence,played_in_rest,30,REST,C5,17.192305,17.538459,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_19,nabiya,나비야,rhythm,late,25,D4,C4,14.884613,14.884613,0.288461,14.884613,15.173075,0,late boundary by 288 ms
+mixed_recorder_nabiya_19,nabiya,나비야,pitch,wrong_note,20,E4,D#4,11.653845,12.230768,0.000000,,,0,wrong note
+mixed_recorder_nabiya_19,nabiya,나비야,silence,missing_note,10,D4,REST,5.538461,6.115384,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_19,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played
+mixed_recorder_nabiya_20,nabiya,나비야,rhythm,early,27,E4,G4,16.038459,16.038459,0.144231,16.038459,15.894229,0,early boundary by 144 ms
+mixed_recorder_nabiya_20,nabiya,나비야,pitch,wrong_note,5,F4,F#4,2.653846,3.230769,0.000000,,,0,wrong note
+mixed_recorder_nabiya_20,nabiya,나비야,silence,missing_note,12,E4,REST,6.461538,7.038461,0.000000,,,1,target note is omitted
+mixed_recorder_nabiya_20,nabiya,나비야,silence,played_in_rest,11,REST,E4,6.115384,6.461538,0.000000,,,0,target rest is played
+mixed_piano_santoki_01,santoki,산토끼,rhythm,late,14,C4,G4,7.607139,7.607139,0.176786,7.607139,7.783924,0,late boundary by 177 ms
+mixed_piano_santoki_01,santoki,산토끼,pitch,wrong_note,23,D4,E4,11.678565,12.214279,0.000000,,,0,wrong note
+mixed_piano_santoki_01,santoki,산토끼,silence,missing_note,17,G4,REST,8.678567,9.214281,0.000000,,,1,target note is omitted
+mixed_piano_santoki_01,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_02,santoki,산토끼,rhythm,early,14,C4,G4,7.607139,7.607139,0.214286,7.607139,7.392853,0,early boundary by 214 ms
+mixed_piano_santoki_02,santoki,산토끼,pitch,wrong_note,26,D4,C#4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_02,santoki,산토끼,silence,missing_note,24,F4,REST,12.214279,12.749993,0.000000,,,1,target note is omitted
+mixed_piano_santoki_02,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_piano_santoki_03,santoki,산토끼,rhythm,late,20,G4,E4,10.607137,10.607137,0.267857,10.607137,10.874994,0,late boundary by 268 ms
+mixed_piano_santoki_03,santoki,산토끼,pitch,wrong_note,28,C4,B3,14.142850,15.214278,0.000000,,,0,wrong note
+mixed_piano_santoki_03,santoki,산토끼,silence,missing_note,26,D4,REST,13.285707,13.821421,0.000000,,,1,target note is omitted
+mixed_piano_santoki_03,santoki,산토끼,silence,played_in_rest,10,REST,C4,5.142854,5.464283,0.000000,,,0,target rest is played
+mixed_piano_santoki_04,santoki,산토끼,rhythm,early,4,G4,E4,2.464284,2.464284,0.133929,2.464284,2.330356,0,early boundary by 134 ms
+mixed_piano_santoki_04,santoki,산토끼,pitch,wrong_note,21,E4,F4,10.607137,11.142851,0.000000,,,0,wrong note
+mixed_piano_santoki_04,santoki,산토끼,silence,missing_note,8,E4,REST,4.071426,4.607140,0.000000,,,1,target note is omitted
+mixed_piano_santoki_04,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_piano_santoki_05,santoki,산토끼,rhythm,late,25,E4,D4,13.285707,13.285707,0.176786,13.285707,13.462493,0,late boundary by 177 ms
+mixed_piano_santoki_05,santoki,산토끼,pitch,wrong_note,7,D4,D#4,3.535712,4.071426,0.000000,,,0,wrong note
+mixed_piano_santoki_05,santoki,산토끼,silence,missing_note,22,G4,REST,11.142851,11.678565,0.000000,,,1,target note is omitted
+mixed_piano_santoki_05,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_santoki_06,santoki,산토끼,rhythm,early,22,G4,D4,11.678565,11.678565,0.214286,11.678565,11.464280,0,early boundary by 214 ms
+mixed_piano_santoki_06,santoki,산토끼,pitch,wrong_note,0,G4,F#4,0.000000,0.535714,0.000000,,,0,wrong note
+mixed_piano_santoki_06,santoki,산토끼,silence,missing_note,8,E4,REST,4.071426,4.607140,0.000000,,,1,target note is omitted
+mixed_piano_santoki_06,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_santoki_07,santoki,산토끼,rhythm,late,24,F4,E4,12.749993,12.749993,0.267857,12.749993,13.017850,0,late boundary by 268 ms
+mixed_piano_santoki_07,santoki,산토끼,pitch,wrong_note,0,G4,F#4,0.000000,0.535714,0.000000,,,0,wrong note
+mixed_piano_santoki_07,santoki,산토끼,silence,missing_note,16,C4,REST,8.142853,8.678567,0.000000,,,1,target note is omitted
+mixed_piano_santoki_07,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_08,santoki,산토끼,rhythm,early,13,G4,C4,7.071425,7.071425,0.133929,7.071425,6.937496,0,early boundary by 134 ms
+mixed_piano_santoki_08,santoki,산토끼,pitch,wrong_note,28,C4,A#3,14.142850,15.214278,0.000000,,,0,wrong note
+mixed_piano_santoki_08,santoki,산토끼,silence,missing_note,26,D4,REST,13.285707,13.821421,0.000000,,,1,target note is omitted
+mixed_piano_santoki_08,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_09,santoki,산토끼,rhythm,late,21,E4,G4,11.142851,11.142851,0.176786,11.142851,11.319637,0,late boundary by 177 ms
+mixed_piano_santoki_09,santoki,산토끼,pitch,wrong_note,24,F4,D#4,12.214279,12.749993,0.000000,,,0,wrong note
+mixed_piano_santoki_09,santoki,산토끼,silence,missing_note,7,D4,REST,3.535712,4.071426,0.000000,,,1,target note is omitted
+mixed_piano_santoki_09,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_10,santoki,산토끼,rhythm,early,21,E4,G4,11.142851,11.142851,0.214286,11.142851,10.928566,0,early boundary by 214 ms
+mixed_piano_santoki_10,santoki,산토끼,pitch,wrong_note,26,D4,C#4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_10,santoki,산토끼,silence,missing_note,13,G4,REST,6.535711,7.071425,0.000000,,,1,target note is omitted
+mixed_piano_santoki_10,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_11,santoki,산토끼,rhythm,late,20,G4,E4,10.607137,10.607137,0.267857,10.607137,10.874994,0,late boundary by 268 ms
+mixed_piano_santoki_11,santoki,산토끼,pitch,wrong_note,11,C4,C#4,5.464283,5.999997,0.000000,,,0,wrong note
+mixed_piano_santoki_11,santoki,산토끼,silence,missing_note,23,D4,REST,11.678565,12.214279,0.000000,,,1,target note is omitted
+mixed_piano_santoki_11,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_12,santoki,산토끼,rhythm,early,6,C4,D4,3.535712,3.535712,0.133929,3.535712,3.401784,0,early boundary by 134 ms
+mixed_piano_santoki_12,santoki,산토끼,pitch,wrong_note,18,C4,D4,9.214281,9.749995,0.000000,,,0,wrong note
+mixed_piano_santoki_12,santoki,산토끼,silence,missing_note,28,C4,REST,14.142850,15.214278,0.000000,,,1,target note is omitted
+mixed_piano_santoki_12,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_santoki_13,santoki,산토끼,rhythm,late,3,E4,G4,1.928570,1.928570,0.176786,1.928570,2.105356,0,late boundary by 177 ms
+mixed_piano_santoki_13,santoki,산토끼,pitch,wrong_note,16,C4,C#4,8.142853,8.678567,0.000000,,,0,wrong note
+mixed_piano_santoki_13,santoki,산토끼,silence,missing_note,6,C4,REST,2.999998,3.535712,0.000000,,,1,target note is omitted
+mixed_piano_santoki_13,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_piano_santoki_14,santoki,산토끼,rhythm,early,7,D4,E4,4.071426,4.071426,0.214286,4.071426,3.857141,0,early boundary by 214 ms
+mixed_piano_santoki_14,santoki,산토끼,pitch,wrong_note,26,D4,E4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_14,santoki,산토끼,silence,missing_note,9,D4,REST,4.607140,5.142854,0.000000,,,1,target note is omitted
+mixed_piano_santoki_14,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_piano_santoki_15,santoki,산토끼,rhythm,late,23,D4,F4,12.214279,12.214279,0.267857,12.214279,12.482136,0,late boundary by 268 ms
+mixed_piano_santoki_15,santoki,산토끼,pitch,wrong_note,26,D4,D#4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_15,santoki,산토끼,silence,missing_note,4,G4,REST,1.928570,2.464284,0.000000,,,1,target note is omitted
+mixed_piano_santoki_15,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_16,santoki,산토끼,rhythm,early,20,G4,E4,10.607137,10.607137,0.133929,10.607137,10.473209,0,early boundary by 134 ms
+mixed_piano_santoki_16,santoki,산토끼,pitch,wrong_note,17,G4,F4,8.678567,9.214281,0.000000,,,0,wrong note
+mixed_piano_santoki_16,santoki,산토끼,silence,missing_note,13,G4,REST,6.535711,7.071425,0.000000,,,1,target note is omitted
+mixed_piano_santoki_16,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_santoki_17,santoki,산토끼,rhythm,late,14,C4,G4,7.607139,7.607139,0.176786,7.607139,7.783924,0,late boundary by 177 ms
+mixed_piano_santoki_17,santoki,산토끼,pitch,wrong_note,26,D4,E4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_17,santoki,산토끼,silence,missing_note,0,G4,REST,0.000000,0.535714,0.000000,,,1,target note is omitted
+mixed_piano_santoki_17,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_18,santoki,산토끼,rhythm,early,16,C4,G4,8.678567,8.678567,0.214286,8.678567,8.464281,0,early boundary by 214 ms
+mixed_piano_santoki_18,santoki,산토끼,pitch,wrong_note,0,G4,F4,0.000000,0.535714,0.000000,,,0,wrong note
+mixed_piano_santoki_18,santoki,산토끼,silence,missing_note,28,C4,REST,14.142850,15.214278,0.000000,,,1,target note is omitted
+mixed_piano_santoki_18,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_santoki_19,santoki,산토끼,rhythm,late,20,G4,E4,10.607137,10.607137,0.267857,10.607137,10.874994,0,late boundary by 268 ms
+mixed_piano_santoki_19,santoki,산토끼,pitch,wrong_note,26,D4,C#4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_piano_santoki_19,santoki,산토끼,silence,missing_note,23,D4,REST,11.678565,12.214279,0.000000,,,1,target note is omitted
+mixed_piano_santoki_19,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_piano_santoki_20,santoki,산토끼,rhythm,early,14,C4,G4,7.607139,7.607139,0.133929,7.607139,7.473210,0,early boundary by 134 ms
+mixed_piano_santoki_20,santoki,산토끼,pitch,wrong_note,25,E4,F4,12.749993,13.285707,0.000000,,,0,wrong note
+mixed_piano_santoki_20,santoki,산토끼,silence,missing_note,8,E4,REST,4.071426,4.607140,0.000000,,,1,target note is omitted
+mixed_piano_santoki_20,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_01,santoki,산토끼,rhythm,late,17,G4,C4,9.214281,9.214281,0.176786,9.214281,9.391066,0,late boundary by 177 ms
+mixed_recorder_santoki_01,santoki,산토끼,pitch,wrong_note,2,E4,F#4,0.857142,1.392856,0.000000,,,0,wrong note
+mixed_recorder_santoki_01,santoki,산토끼,silence,missing_note,22,G4,REST,11.142851,11.678565,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_01,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_02,santoki,산토끼,rhythm,early,25,E4,D4,13.285707,13.285707,0.214286,13.285707,13.071422,0,early boundary by 214 ms
+mixed_recorder_santoki_02,santoki,산토끼,pitch,wrong_note,13,G4,F#4,6.535711,7.071425,0.000000,,,0,wrong note
+mixed_recorder_santoki_02,santoki,산토끼,silence,missing_note,2,E4,REST,0.857142,1.392856,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_02,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_recorder_santoki_03,santoki,산토끼,rhythm,late,17,G4,C4,9.214281,9.214281,0.267857,9.214281,9.482138,0,late boundary by 268 ms
+mixed_recorder_santoki_03,santoki,산토끼,pitch,wrong_note,2,E4,F4,0.857142,1.392856,0.000000,,,0,wrong note
+mixed_recorder_santoki_03,santoki,산토끼,silence,missing_note,6,C4,REST,2.999998,3.535712,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_03,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_04,santoki,산토끼,rhythm,early,5,E4,C4,2.999998,2.999998,0.133929,2.999998,2.866070,0,early boundary by 134 ms
+mixed_recorder_santoki_04,santoki,산토끼,pitch,wrong_note,24,F4,F#4,12.214279,12.749993,0.000000,,,0,wrong note
+mixed_recorder_santoki_04,santoki,산토끼,silence,missing_note,17,G4,REST,8.678567,9.214281,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_04,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_05,santoki,산토끼,rhythm,late,13,G4,C4,7.071425,7.071425,0.176786,7.071425,7.248210,0,late boundary by 177 ms
+mixed_recorder_santoki_05,santoki,산토끼,pitch,wrong_note,3,E4,F#4,1.392856,1.928570,0.000000,,,0,wrong note
+mixed_recorder_santoki_05,santoki,산토끼,silence,missing_note,15,G4,REST,7.607139,8.142853,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_05,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_06,santoki,산토끼,rhythm,early,5,E4,C4,2.999998,2.999998,0.214286,2.999998,2.785713,0,early boundary by 214 ms
+mixed_recorder_santoki_06,santoki,산토끼,pitch,wrong_note,18,C4,B3,9.214281,9.749995,0.000000,,,0,wrong note
+mixed_recorder_santoki_06,santoki,산토끼,silence,missing_note,7,D4,REST,3.535712,4.071426,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_06,santoki,산토끼,silence,played_in_rest,10,REST,C4,5.142854,5.464283,0.000000,,,0,target rest is played
+mixed_recorder_santoki_07,santoki,산토끼,rhythm,late,21,E4,G4,11.142851,11.142851,0.267857,11.142851,11.410708,0,late boundary by 268 ms
+mixed_recorder_santoki_07,santoki,산토끼,pitch,wrong_note,26,D4,E4,13.285707,13.821421,0.000000,,,0,wrong note
+mixed_recorder_santoki_07,santoki,산토끼,silence,missing_note,14,C4,REST,7.071425,7.607139,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_07,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_recorder_santoki_08,santoki,산토끼,rhythm,early,25,E4,D4,13.285707,13.285707,0.133929,13.285707,13.151779,0,early boundary by 134 ms
+mixed_recorder_santoki_08,santoki,산토끼,pitch,wrong_note,3,E4,F4,1.392856,1.928570,0.000000,,,0,wrong note
+mixed_recorder_santoki_08,santoki,산토끼,silence,missing_note,18,C4,REST,9.214281,9.749995,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_08,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_recorder_santoki_09,santoki,산토끼,rhythm,late,25,E4,D4,13.285707,13.285707,0.176786,13.285707,13.462493,0,late boundary by 177 ms
+mixed_recorder_santoki_09,santoki,산토끼,pitch,wrong_note,17,G4,G#4,8.678567,9.214281,0.000000,,,0,wrong note
+mixed_recorder_santoki_09,santoki,산토끼,silence,missing_note,28,C4,REST,14.142850,15.214278,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_09,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_recorder_santoki_10,santoki,산토끼,rhythm,early,7,D4,E4,4.071426,4.071426,0.214286,4.071426,3.857141,0,early boundary by 214 ms
+mixed_recorder_santoki_10,santoki,산토끼,pitch,wrong_note,17,G4,A4,8.678567,9.214281,0.000000,,,0,wrong note
+mixed_recorder_santoki_10,santoki,산토끼,silence,missing_note,25,E4,REST,12.749993,13.285707,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_10,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_11,santoki,산토끼,rhythm,late,21,E4,G4,11.142851,11.142851,0.267857,11.142851,11.410708,0,late boundary by 268 ms
+mixed_recorder_santoki_11,santoki,산토끼,pitch,wrong_note,12,E4,F4,5.999997,6.535711,0.000000,,,0,wrong note
+mixed_recorder_santoki_11,santoki,산토끼,silence,missing_note,6,C4,REST,2.999998,3.535712,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_11,santoki,산토끼,silence,played_in_rest,10,REST,C4,5.142854,5.464283,0.000000,,,0,target rest is played
+mixed_recorder_santoki_12,santoki,산토끼,rhythm,early,5,E4,C4,2.999998,2.999998,0.133929,2.999998,2.866070,0,early boundary by 134 ms
+mixed_recorder_santoki_12,santoki,산토끼,pitch,wrong_note,8,E4,D4,4.071426,4.607140,0.000000,,,0,wrong note
+mixed_recorder_santoki_12,santoki,산토끼,silence,missing_note,3,E4,REST,1.392856,1.928570,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_12,santoki,산토끼,silence,played_in_rest,10,REST,C4,5.142854,5.464283,0.000000,,,0,target rest is played
+mixed_recorder_santoki_13,santoki,산토끼,rhythm,late,21,E4,G4,11.142851,11.142851,0.176786,11.142851,11.319637,0,late boundary by 177 ms
+mixed_recorder_santoki_13,santoki,산토끼,pitch,wrong_note,28,C4,C#4,14.142850,15.214278,0.000000,,,0,wrong note
+mixed_recorder_santoki_13,santoki,산토끼,silence,missing_note,25,E4,REST,12.749993,13.285707,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_13,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_14,santoki,산토끼,rhythm,early,4,G4,E4,2.464284,2.464284,0.214286,2.464284,2.249999,0,early boundary by 214 ms
+mixed_recorder_santoki_14,santoki,산토끼,pitch,wrong_note,16,C4,B3,8.142853,8.678567,0.000000,,,0,wrong note
+mixed_recorder_santoki_14,santoki,산토끼,silence,missing_note,0,G4,REST,0.000000,0.535714,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_14,santoki,산토끼,silence,played_in_rest,10,REST,C4,5.142854,5.464283,0.000000,,,0,target rest is played
+mixed_recorder_santoki_15,santoki,산토끼,rhythm,late,15,G4,C4,8.142853,8.142853,0.267857,8.142853,8.410710,0,late boundary by 268 ms
+mixed_recorder_santoki_15,santoki,산토끼,pitch,wrong_note,3,E4,F4,1.392856,1.928570,0.000000,,,0,wrong note
+mixed_recorder_santoki_15,santoki,산토끼,silence,missing_note,24,F4,REST,12.214279,12.749993,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_15,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_recorder_santoki_16,santoki,산토끼,rhythm,early,3,E4,G4,1.928570,1.928570,0.133929,1.928570,1.794642,0,early boundary by 134 ms
+mixed_recorder_santoki_16,santoki,산토끼,pitch,wrong_note,25,E4,D4,12.749993,13.285707,0.000000,,,0,wrong note
+mixed_recorder_santoki_16,santoki,산토끼,silence,missing_note,13,G4,REST,6.535711,7.071425,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_16,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_17,santoki,산토끼,rhythm,late,7,D4,E4,4.071426,4.071426,0.176786,4.071426,4.248212,0,late boundary by 177 ms
+mixed_recorder_santoki_17,santoki,산토끼,pitch,wrong_note,12,E4,F4,5.999997,6.535711,0.000000,,,0,wrong note
+mixed_recorder_santoki_17,santoki,산토끼,silence,missing_note,25,E4,REST,12.749993,13.285707,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_17,santoki,산토끼,silence,played_in_rest,27,REST,C4,13.821421,14.142850,0.000000,,,0,target rest is played
+mixed_recorder_santoki_18,santoki,산토끼,rhythm,early,16,C4,G4,8.678567,8.678567,0.214286,8.678567,8.464281,0,early boundary by 214 ms
+mixed_recorder_santoki_18,santoki,산토끼,pitch,wrong_note,9,D4,E4,4.607140,5.142854,0.000000,,,0,wrong note
+mixed_recorder_santoki_18,santoki,산토끼,silence,missing_note,3,E4,REST,1.392856,1.928570,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_18,santoki,산토끼,silence,played_in_rest,1,REST,E4,0.535714,0.857142,0.000000,,,0,target rest is played
+mixed_recorder_santoki_19,santoki,산토끼,rhythm,late,14,C4,G4,7.607139,7.607139,0.267857,7.607139,7.874996,0,late boundary by 268 ms
+mixed_recorder_santoki_19,santoki,산토끼,pitch,wrong_note,2,E4,F#4,0.857142,1.392856,0.000000,,,0,wrong note
+mixed_recorder_santoki_19,santoki,산토끼,silence,missing_note,4,G4,REST,1.928570,2.464284,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_19,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_recorder_santoki_20,santoki,산토끼,rhythm,early,20,G4,E4,10.607137,10.607137,0.133929,10.607137,10.473209,0,early boundary by 134 ms
+mixed_recorder_santoki_20,santoki,산토끼,pitch,wrong_note,6,C4,A#3,2.999998,3.535712,0.000000,,,0,wrong note
+mixed_recorder_santoki_20,santoki,산토끼,silence,missing_note,9,D4,REST,4.607140,5.142854,0.000000,,,1,target note is omitted
+mixed_recorder_santoki_20,santoki,산토끼,silence,played_in_rest,19,REST,G4,9.749995,10.071423,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,15,B4,A4,13.565214,13.565214,0.286956,13.565214,13.852170,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,33,D4,C4,22.347820,22.782603,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,31,E4,REST,21.391299,21.826081,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,73,E5,D5,76.347806,76.347806,0.313043,76.347806,76.034763,0,early boundary by 313 ms
+mixed_piano_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,71,G5,G#5,74.608676,75.043459,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,34,G4,REST,22.782603,23.217385,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,36,B4,G4,24.521733,24.521733,0.313043,24.521733,24.834776,0,late boundary by 313 ms
+mixed_piano_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,3,B4,A4,6.521737,6.956520,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,22,B3,REST,16.608691,17.260865,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,17,A4,G4,14.434779,14.434779,0.217391,14.434779,14.217388,0,early boundary by 217 ms
+mixed_piano_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,80,E5,F#5,79.418458,79.907588,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,62,D5,REST,69.826069,70.652609,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,74,D5,G5,76.782589,76.782589,0.286956,76.782589,77.069545,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,60,G5,F#5,68.956504,69.391286,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,22,B3,REST,16.608691,17.260865,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,74,D5,G5,76.782589,76.782589,0.313043,76.782589,76.469546,0,early boundary by 313 ms
+mixed_piano_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,43,B4,A#4,60.173898,60.826071,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,66,B5,REST,71.999981,72.434764,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,73,E5,D5,76.347806,76.347806,0.313043,76.347806,76.660850,0,late boundary by 313 ms
+mixed_piano_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,5,A4,G4,7.478259,8.347824,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,48,B4,REST,62.782593,63.217375,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,9,G4,F#4,10.086954,10.086954,0.217391,10.086954,9.869563,0,early boundary by 217 ms
+mixed_piano_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,57,A5,B5,67.565200,67.999982,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,30,F#4,REST,20.521734,21.391299,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,38,A4,E4,25.391298,25.391298,0.286956,25.391298,25.678254,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,58,A5,G#5,67.999982,68.434765,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,70,D5,REST,74.173894,74.608676,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,6,G4,B3,8.782606,8.782606,0.313043,8.782606,8.469563,0,early boundary by 313 ms
+mixed_piano_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,37,G4,G#4,24.521733,24.956515,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,18,G4,REST,14.434779,14.869561,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,24,B4,A4,17.913039,17.913039,0.434782,17.913039,18.347821,0,late boundary by 435 ms
+mixed_piano_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,49,D5,D#5,63.217375,63.652158,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,45,B5,REST,61.043463,61.478245,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,70,D5,G5,74.608676,74.608676,0.217391,74.608676,74.391285,0,early boundary by 217 ms
+mixed_piano_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,36,B4,C#5,23.652168,24.521733,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,29,G4,REST,20.086951,20.521734,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,56,B5,A5,67.565200,67.565200,0.286956,67.565200,67.852156,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,22,B3,C#4,16.608691,17.260865,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,18,G4,REST,14.434779,14.869561,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,38,A4,E4,25.391298,25.391298,0.313043,25.391298,25.078254,0,early boundary by 313 ms
+mixed_piano_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,57,A5,G#5,67.565200,67.999982,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,70,D5,REST,74.173894,74.608676,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,6,G4,B3,8.782606,8.782606,0.313043,8.782606,9.095650,0,late boundary by 313 ms
+mixed_piano_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,49,D5,D#5,63.217375,63.652158,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,19,E4,REST,14.869561,15.304344,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,79,A5,E5,79.418458,79.418458,0.217391,79.418458,79.201067,0,early boundary by 217 ms
+mixed_piano_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,16,A4,G#4,13.565214,13.999996,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,50,G5,REST,63.652158,64.086940,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,45,B5,A5,61.478245,61.478245,0.286956,61.478245,61.765201,0,late boundary by 287 ms
+mixed_piano_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,24,B4,A4,17.478256,17.913039,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,57,A5,REST,67.565200,67.999982,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,38,A4,E4,25.391298,25.391298,0.313043,25.391298,25.078254,0,early boundary by 313 ms
+mixed_piano_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,76,C6,D6,77.217371,77.652154,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,50,G5,REST,63.652158,64.086940,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,24,B4,A4,17.913039,17.913039,0.434782,17.913039,18.347821,0,late boundary by 435 ms
+mixed_piano_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,26,G4,A4,18.782604,19.217386,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,79,A5,REST,78.956501,79.418458,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_piano_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,37,G4,A4,24.956515,24.956515,0.217391,24.956515,24.739124,0,early boundary by 217 ms
+mixed_piano_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,40,F#4,G#4,25.826080,26.260863,0.000000,,,0,wrong note
+mixed_piano_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,77,B5,REST,77.652154,78.521719,0.000000,,,1,target note is omitted
+mixed_piano_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,60,G5,E5,69.391286,69.391286,0.286956,69.391286,69.678243,0,late boundary by 287 ms
+mixed_recorder_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,6,G4,F#4,8.347824,8.782606,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,16,A4,REST,13.565214,13.999996,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_01,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,67,A5,G5,73.304329,73.304329,0.347826,73.304329,72.956503,0,early boundary by 348 ms
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,18,G4,F#4,14.434779,14.869561,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,56,B5,REST,66.695635,67.565200,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_02,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,39,E4,F#4,25.826080,25.826080,0.313043,25.826080,26.139124,0,late boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,68,G5,F#5,73.304329,73.739111,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,36,B4,REST,23.652168,24.521733,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_03,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,33,D4,G4,22.782603,22.782603,0.217391,22.782603,22.565212,0,early boundary by 217 ms
+mixed_recorder_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,36,B4,C#5,23.652168,24.521733,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,75,G5,REST,76.782589,77.217371,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_04,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,72,F#5,E5,75.913024,75.913024,0.286956,75.913024,76.199980,0,late boundary by 287 ms
+mixed_recorder_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,68,G5,F#5,73.304329,73.739111,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,80,E5,REST,79.418458,79.907588,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_05,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,5,A4,G4,8.347824,8.347824,0.347826,8.347824,7.999998,0,early boundary by 348 ms
+mixed_recorder_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,26,G4,G#4,18.782604,19.217386,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,47,G5,REST,62.347810,62.782593,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_06,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,50,G5,F#5,64.086940,64.086940,0.434782,64.086940,64.521723,0,late boundary by 435 ms
+mixed_recorder_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,61,E5,D5,69.391286,69.826069,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,83,G5,REST,80.999979,82.501337,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_07,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,45,B5,A5,61.478245,61.478245,0.217391,61.478245,61.260854,0,early boundary by 217 ms
+mixed_recorder_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,35,C5,D5,23.217385,23.652168,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,47,G5,REST,62.347810,62.782593,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_08,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,67,A5,G5,73.304329,73.304329,0.286956,73.304329,73.591285,0,late boundary by 287 ms
+mixed_recorder_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,39,E4,D#4,25.391298,25.826080,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,16,A4,REST,13.565214,13.999996,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_09,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,61,E5,D5,69.826069,69.826069,0.313043,69.826069,69.513026,0,early boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,71,G5,F5,74.608676,75.043459,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,6,G4,REST,8.347824,8.782606,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_10,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,73,E5,D5,76.347806,76.347806,0.313043,76.347806,76.660850,0,late boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,6,G4,F#4,8.347824,8.782606,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,19,E4,REST,14.869561,15.304344,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_11,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,48,B4,D5,63.217375,63.217375,0.217391,63.217375,62.999984,0,early boundary by 217 ms
+mixed_recorder_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,35,C5,C#5,23.217385,23.652168,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,70,D5,REST,74.173894,74.608676,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_12,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,5,A4,G4,8.347824,8.347824,0.286956,8.347824,8.634780,0,late boundary by 287 ms
+mixed_recorder_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,53,C5,B4,65.391288,66.043461,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,30,F#4,REST,20.521734,21.391299,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_13,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,4,REST,A4,6.956520,7.478259,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,75,G5,C6,77.217371,77.217371,0.313043,77.217371,76.904328,0,early boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,41,G4,F4,26.260863,27.556152,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,25,A4,REST,17.913039,18.782604,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_14,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,50,G5,F#5,64.086940,64.086940,0.434782,64.086940,64.521723,0,late boundary by 435 ms
+mixed_recorder_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,41,G4,A4,26.260863,27.556152,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,30,F#4,REST,20.521734,21.391299,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_15,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,82,REST,G5,80.478240,80.999979,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,19,E4,D4,15.304344,15.304344,0.217391,15.304344,15.086953,0,early boundary by 217 ms
+mixed_recorder_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,25,A4,A#4,17.913039,18.782604,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,58,A5,REST,67.999982,68.434765,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_16,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,35,C5,B4,23.652168,23.652168,0.286956,23.652168,23.939124,0,late boundary by 287 ms
+mixed_recorder_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,30,F#4,E4,20.521734,21.391299,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,14,C5,REST,12.260866,12.695649,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_17,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,17,A4,G4,14.434779,14.434779,0.313043,14.434779,14.121735,0,early boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,56,B5,A#5,66.695635,67.565200,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,40,F#4,REST,25.826080,26.260863,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_18,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,rhythm,late,8,D4,G4,9.652171,9.652171,0.313043,9.652171,9.965215,0,late boundary by 313 ms
+mixed_recorder_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,27,B3,A#3,19.217386,19.652169,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,79,A5,REST,78.956501,79.418458,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_19,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,32,REST,D4,21.826081,22.347820,0.000000,,,0,target rest is played
+mixed_recorder_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,rhythm,early,71,G5,F#5,75.043459,75.043459,0.217391,75.043459,74.826068,0,early boundary by 217 ms
+mixed_recorder_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,pitch,wrong_note,22,B3,C#4,16.608691,17.260865,0.000000,,,0,wrong note
+mixed_recorder_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,silence,missing_note,47,G5,REST,62.347810,62.782593,0.000000,,,1,target note is omitted
+mixed_recorder_rock_a_bye_baby_20,rock_a_bye_baby,Rock-a-bye Baby,silence,played_in_rest,59,REST,G5,68.434765,68.956504,0.000000,,,0,target rest is played

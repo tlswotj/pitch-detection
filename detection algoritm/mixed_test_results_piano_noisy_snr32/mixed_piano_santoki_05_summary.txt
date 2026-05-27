@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_piano_santoki_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio_noisy/noisy_snr32/audio/mixed_piano_santoki_05_noisy_snr32.wav"
+  BPM:       112.000
+  Audio:     44100 Hz, 2 channel(s), 15.26 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    piano
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            761
+  Overall accuracy:  634/761 (83.3%)
+  Note accuracy:     597/694 (86.0%)
+  Rest accuracy:     37/67 (55.2%)
+  Stable accuracy:   557/616 (90.4% after 100 ms transitions)
+  Change delay <= 100 ms: 25/28
+  Worst measured change delay: 1730.0 ms

@@ -1,0 +1,10 @@
+source,external_midi/rock_a_bye_baby.mid
+track,1
+track_name,unbenannt
+bpm,69.000017
+note_count,74
+min_midi,59
+max_midi,84
+min_rest_ms,100.000
+source_note_count,74
+merged_short_rests,68

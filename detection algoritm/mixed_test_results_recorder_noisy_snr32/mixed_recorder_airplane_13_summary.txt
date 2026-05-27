@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_recorder_airplane_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio_noisy/noisy_snr32/audio/mixed_recorder_airplane_13_noisy_snr32.wav"
+  BPM:       108.000
+  Audio:     44100 Hz, 2 channel(s), 18.05 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    recorder
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            900
+  Overall accuracy:  712/900 (79.1%)
+  Note accuracy:     692/830 (83.4%)
+  Rest accuracy:     20/70 (28.6%)
+  Stable accuracy:   673/756 (89.0% after 100 ms transitions)
+  Change delay <= 100 ms: 18/29
+  Worst measured change delay: 3217.8 ms

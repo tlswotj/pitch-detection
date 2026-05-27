@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_recorder_airplane_17,airplane,비행기,rhythm,late,24,D4,E4,15.444445,15.444445,0.183333,15.444445,15.627779,0,late boundary by 183 ms
+mixed_recorder_airplane_17,airplane,비행기,pitch,wrong_note,13,E4,D#4,7.888889,8.444445,0.000000,,,0,wrong note
+mixed_recorder_airplane_17,airplane,비행기,silence,missing_note,18,D4,REST,11.222223,11.777778,0.000000,,,1,target note is omitted
+mixed_recorder_airplane_17,airplane,비행기,silence,played_in_rest,1,REST,D4,0.555556,0.888889,0.000000,,,0,target rest is played

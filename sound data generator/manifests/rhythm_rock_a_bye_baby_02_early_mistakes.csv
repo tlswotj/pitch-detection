@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,16,early,16,17,A4,G4,0.330000,0.286956,13.913040,13.626083,A4->G4 is early by 287 ms

@@ -1,0 +1,4 @@
+song_slug,title,mistake_id,kind,target_index,target_note,performance_note,start_s,end_s,description
+santoki,산토끼,santoki_1,pitch,3,G4,A4,1.607143,2.142857,"G4 should be played, but performance plays A4"
+santoki,산토끼,santoki_2,early,13,G4,G4,7.232143,7.500000,G4 ends 0.5 beat too early before C4
+santoki,산토끼,santoki_3,pitch,21,F4,E4,11.250000,11.785714,"F4 should be played, but performance plays E4"

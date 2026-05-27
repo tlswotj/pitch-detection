@@ -1,0 +1,20 @@
+# Local secret
+passwd
+
+# Generated audio datasets are reproducible and too large for a normal Git repo.
+*.wav
+sound data generator/audio/
+sound data generator/audio_noisy/
+
+# Build/cache outputs
+detection algoritm/pitch_detector
+__pycache__/
+*.py[cod]
+
+# Runtime logs
+*.log
+*_launcher.log
+
+# Local editor/system files
+.DS_Store
+*.swp

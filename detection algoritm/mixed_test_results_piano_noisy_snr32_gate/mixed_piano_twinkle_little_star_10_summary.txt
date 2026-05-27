@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_piano_twinkle_little_star_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio_noisy/noisy_snr32/audio/mixed_piano_twinkle_little_star_10_noisy_snr32.wav"
+  BPM:       100.000
+  Audio:     44100 Hz, 2 channel(s), 30.29 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    piano
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            1512
+  Overall accuracy:  1339/1512 (88.6%)
+  Note accuracy:     1293/1438 (89.9%)
+  Rest accuracy:     46/74 (62.2%)
+  Stable accuracy:   1156/1258 (91.9% after 100 ms transitions)
+  Change delay <= 100 ms: 44/46
+  Worst measured change delay: 10000.0 ms

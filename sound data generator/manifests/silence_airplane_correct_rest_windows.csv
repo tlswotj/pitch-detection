@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_airplane_correct_rest,airplane,비행기,correct_rest,0.555556,0.888889,1,REST,target rest and performance is silent
+silence_airplane_correct_rest,airplane,비행기,correct_rest,4.777778,5.111111,1,REST,target rest and performance is silent
+silence_airplane_correct_rest,airplane,비행기,correct_rest,11.777778,12.111112,1,REST,target rest and performance is silent
+silence_airplane_correct_rest,airplane,비행기,correct_rest,16.555556,16.888890,1,REST,target rest and performance is silent

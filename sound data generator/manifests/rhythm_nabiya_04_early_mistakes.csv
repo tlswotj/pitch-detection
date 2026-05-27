@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_nabiya_04_early,nabiya,나비야,10,early,10,11,E4,F4,0.400000,0.230769,6.346153,6.115384,E4->F4 is early by 231 ms

@@ -1,0 +1,19 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/nabiya_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/rhythm_nabiya_07_late.wav"
+  BPM:       104.000
+  Audio:     44100 Hz, 2 channel(s), 17.36 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            865
+  Overall accuracy:  815/865 (94.2%)
+  Note accuracy:     815/863 (94.4%)
+  Rest accuracy:     0/2 (0.0%)
+  Stable accuracy:   715/726 (98.5% after 100 ms transitions)
+  Change delay <= 100 ms: 27/28
+  Worst measured change delay: 336.9 ms

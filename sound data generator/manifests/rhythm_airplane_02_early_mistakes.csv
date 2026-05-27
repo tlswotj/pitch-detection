@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_airplane_02_early,airplane,비행기,2,early,2,3,C4,D4,0.330000,0.183333,1.666667,1.483333,C4->D4 is early by 183 ms

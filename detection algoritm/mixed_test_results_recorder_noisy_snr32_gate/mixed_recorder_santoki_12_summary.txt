@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_recorder_santoki_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio_noisy/noisy_snr32/audio/mixed_recorder_santoki_12_noisy_snr32.wav"
+  BPM:       112.000
+  Audio:     44100 Hz, 2 channel(s), 15.26 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    recorder
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            761
+  Overall accuracy:  592/761 (77.8%)
+  Note accuracy:     552/694 (79.5%)
+  Rest accuracy:     40/67 (59.7%)
+  Stable accuracy:   557/616 (90.4% after 100 ms transitions)
+  Change delay <= 100 ms: 21/29
+  Worst measured change delay: 4677.1 ms

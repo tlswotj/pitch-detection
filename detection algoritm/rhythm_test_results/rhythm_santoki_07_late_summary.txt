@@ -1,0 +1,19 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/santoki_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/rhythm_santoki_07_late.wav"
+  BPM:       112.000
+  Audio:     44100 Hz, 2 channel(s), 13.98 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            696
+  Overall accuracy:  639/696 (91.8%)
+  Note accuracy:     639/694 (92.1%)
+  Rest accuracy:     0/2 (0.0%)
+  Stable accuracy:   561/572 (98.1% after 100 ms transitions)
+  Change delay <= 100 ms: 24/25
+  Worst measured change delay: 330.0 ms

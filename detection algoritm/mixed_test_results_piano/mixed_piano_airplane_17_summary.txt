@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_piano_airplane_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/mixed_piano_airplane_17.wav"
+  BPM:       108.000
+  Audio:     44100 Hz, 2 channel(s), 18.05 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    piano
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            900
+  Overall accuracy:  785/900 (87.2%)
+  Note accuracy:     742/830 (89.4%)
+  Rest accuracy:     43/70 (61.4%)
+  Stable accuracy:   693/756 (91.7% after 100 ms transitions)
+  Change delay <= 100 ms: 26/29
+  Worst measured change delay: 4264.4 ms

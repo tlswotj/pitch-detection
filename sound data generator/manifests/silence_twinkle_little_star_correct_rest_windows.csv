@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_twinkle_little_star_correct_rest,twinkle_little_star,작은별,correct_rest,1.200000,1.560000,1,REST,target rest and performance is silent
+silence_twinkle_little_star_correct_rest,twinkle_little_star,작은별,correct_rest,9.960000,10.320000,1,REST,target rest and performance is silent
+silence_twinkle_little_star_correct_rest,twinkle_little_star,작은별,correct_rest,19.920000,20.280000,1,REST,target rest and performance is silent
+silence_twinkle_little_star_correct_rest,twinkle_little_star,작은별,correct_rest,28.680000,29.040000,1,REST,target rest and performance is silent

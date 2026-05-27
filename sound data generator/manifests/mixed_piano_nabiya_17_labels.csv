@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_nabiya_17,nabiya,나비야,rhythm,late,9,C4,D4,5.538461,5.538461,0.190385,5.538461,5.728845,0,late boundary by 190 ms
+mixed_piano_nabiya_17,nabiya,나비야,pitch,wrong_note,19,E4,D4,11.076922,11.653845,0.000000,,,0,wrong note
+mixed_piano_nabiya_17,nabiya,나비야,silence,missing_note,29,G4,REST,16.615382,17.192305,0.000000,,,1,target note is omitted
+mixed_piano_nabiya_17,nabiya,나비야,silence,played_in_rest,1,REST,E4,0.576923,0.923077,0.000000,,,0,target rest is played

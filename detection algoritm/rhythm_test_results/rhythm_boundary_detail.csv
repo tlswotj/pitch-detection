@@ -1,0 +1,1129 @@
+test_id,source_slug,title,boundary_id,prev_note,next_note,truth_error,predicted_error,correct,truth_delta_ms,predicted_delta_ms
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,1,C4,G4,1,1,1,150.0,140.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,6,G4,F4,1,1,1,-198.0,-200.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,12,D4,C4,1,1,1,300.0,280.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,-20.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,17,F4,E4,1,1,1,-240.0,-220.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,24,F4,E4,1,1,1,150.0,160.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,29,C4,G4,1,1,1,-198.0,-200.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,34,G4,F4,1,1,1,300.0,300.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,40,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,1,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,3,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,5,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,6,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,8,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,10,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,12,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,13,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,15,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,17,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,19,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,20,D4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,22,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,24,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,26,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,27,D4,C4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,29,C4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,31,G4,A4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,33,A4,G4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,34,G4,F4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,36,F4,E4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,38,E4,D4,0,0,1,0.0,0.0
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,40,D4,C4,1,1,1,-240.0,-240.0
+rhythm_airplane_01_late,airplane,비행기,0,E4,D4,1,1,1,138.9,140.0
+rhythm_airplane_01_late,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_01_late,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,2,C4,D4,1,1,1,-183.3,-180.0
+rhythm_airplane_02_early,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_02_early,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,6,E4,D4,1,1,1,277.8,260.0
+rhythm_airplane_03_late,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_03_late,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,13,E4,D4,1,1,1,-222.2,-220.0
+rhythm_airplane_04_early,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_04_early,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,14,D4,C4,1,1,1,138.9,140.0
+rhythm_airplane_05_late,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_05_late,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,16,D4,E4,1,1,1,-183.3,-180.0
+rhythm_airplane_06_early,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_06_early,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_07_late,airplane,비행기,21,D4,E4,1,1,1,277.8,280.0
+rhythm_airplane_07_late,airplane,비행기,22,E4,D4,0,1,0,0.0,-700.0
+rhythm_airplane_07_late,airplane,비행기,23,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,0,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,1,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,2,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,3,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,6,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,9,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,13,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,14,D4,C4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,15,C4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,16,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,19,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,21,D4,E4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,22,E4,D4,0,0,1,0.0,0.0
+rhythm_airplane_08_early,airplane,비행기,23,D4,C4,1,1,1,-222.2,-200.0
+rhythm_nabiya_01_late,nabiya,나비야,0,G4,E4,1,1,1,144.2,140.0
+rhythm_nabiya_01_late,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_01_late,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,4,F4,D4,1,1,1,-190.4,-200.0
+rhythm_nabiya_02_early,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_02_early,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,8,C4,D4,1,1,1,288.5,300.0
+rhythm_nabiya_03_late,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_03_late,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,10,E4,F4,1,1,1,-230.8,-240.0
+rhythm_nabiya_04_early,nabiya,나비야,11,F4,G4,0,0,1,0.0,-20.0
+rhythm_nabiya_04_early,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_04_early,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,15,G4,E4,1,1,1,144.2,160.0
+rhythm_nabiya_05_late,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_05_late,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,19,F4,D4,1,1,1,-190.4,-180.0
+rhythm_nabiya_06_early,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_06_early,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_07_late,nabiya,나비야,23,C4,E4,1,1,1,288.5,280.0
+rhythm_nabiya_07_late,nabiya,나비야,24,E4,G4,0,0,1,0.0,20.0
+rhythm_nabiya_07_late,nabiya,나비야,26,G4,C5,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,0,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,3,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,4,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,7,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,8,C4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,9,D4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,10,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,11,F4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,15,G4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,18,E4,F4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,19,F4,D4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,22,D4,C4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,23,C4,E4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,24,E4,G4,0,0,1,0.0,0.0
+rhythm_nabiya_08_early,nabiya,나비야,26,G4,C5,1,1,1,-230.8,-240.0
+rhythm_santoki_01_late,santoki,산토끼,0,G4,E4,1,1,1,133.9,140.0
+rhythm_santoki_01_late,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_01_late,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,4,E4,C4,1,1,1,-176.8,-180.0
+rhythm_santoki_02_early,santoki,산토끼,5,C4,D4,0,0,1,0.0,-20.0
+rhythm_santoki_02_early,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_02_early,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,7,E4,D4,1,1,1,267.9,260.0
+rhythm_santoki_03_late,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_03_late,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,10,E4,G4,1,1,1,-214.3,-200.0
+rhythm_santoki_04_early,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_04_early,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,14,C4,G4,1,1,1,133.9,140.0
+rhythm_santoki_05_late,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_05_late,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,17,G4,E4,1,1,1,-176.8,-160.0
+rhythm_santoki_06_early,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_06_early,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,20,D4,F4,1,1,1,267.9,280.0
+rhythm_santoki_07_late,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_07_late,santoki,산토끼,23,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,0,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,2,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,3,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,4,E4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,5,C4,D4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,6,D4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,7,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,8,D4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,9,C4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,10,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,11,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,12,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,13,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,14,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,15,G4,C4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,16,C4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,17,G4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,18,E4,G4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,19,G4,D4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,20,D4,F4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,21,F4,E4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,22,E4,D4,0,0,1,0.0,0.0
+rhythm_santoki_08_early,santoki,산토끼,23,D4,C4,1,1,1,-214.3,-220.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,1,1,1,217.4,220.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,1,1,1,-287.0,-280.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,-20.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,1,1,1,330.4,340.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,1,1,1,-330.4,-320.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,-20.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,1,1,1,217.4,220.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,1,1,1,-287.0,-280.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,1,1,1,330.4,320.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,1,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,2,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,3,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,4,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,5,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,6,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,7,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,8,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,11,C4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,12,D4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,13,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,14,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,16,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,17,G4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,18,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,21,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,22,D4,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,23,B4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,24,A4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,25,G4,B3,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,26,B3,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,27,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,28,G4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,29,F#4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,30,E4,D4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,31,D4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,32,G4,C5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,33,C5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,34,B4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,35,G4,A4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,36,A4,E4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,37,E4,F#4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,38,F#4,G4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,41,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,42,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,43,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,44,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,45,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,46,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,47,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,48,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,51,C5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,52,D5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,53,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,54,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,56,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,57,G5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,58,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,61,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,62,D5,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,63,B5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,64,A5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,65,G5,B4,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,66,B4,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,67,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,68,G5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,69,F#5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,70,E5,D5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,71,D5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,72,G5,C6,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,73,C6,B5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,74,B5,G5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,75,G5,A5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,76,A5,E5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,77,E5,F#5,0,0,1,0.0,0.0
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,78,F#5,G5,1,1,1,-347.8,-340.0

@@ -1,0 +1,4 @@
+song_slug,title,mistake_id,kind,target_index,target_note,performance_note,start_s,end_s,description
+airplane,비행기,airplane_1,pitch,2,C4,C#4,1.111111,1.666667,"C4 should be played, but performance plays C#4"
+airplane,비행기,airplane_2,early,6,E4,E4,4.166667,4.444444,E4 ends 0.5 beat too early before D4
+airplane,비행기,airplane_3,pitch,22,E4,D4,14.444444,15.000000,"E4 should be played, but performance plays D4"

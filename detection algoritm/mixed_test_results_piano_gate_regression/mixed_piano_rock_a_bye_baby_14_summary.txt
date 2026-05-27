@@ -1,0 +1,20 @@
+Detector settings
+  MIDI:      "/home/shin/Desktop/pitch Detection/sound data generator/midi/mixed_piano_rock_a_bye_baby_target.mid"
+  WAV:       "/home/shin/Desktop/pitch Detection/sound data generator/audio/mixed_piano_rock_a_bye_baby_14.wav"
+  BPM:       69.000
+  Audio:     44100 Hz, 2 channel(s), 82.55 s
+  Frame:     60.00 ms
+  Hop:       20.00 ms
+  Preset:    piano
+  Assist:    MIDI rest-tail only
+  Range:     C3-C7
+
+
+Summary
+  Frames:            4125
+  Overall accuracy:  3928/4125 (95.2%)
+  Note accuracy:     1859/2012 (92.4%)
+  Rest accuracy:     2069/2113 (97.9%)
+  Stable accuracy:   3624/3706 (97.8% after 100 ms transitions)
+  Change delay <= 100 ms: 82/84
+  Worst measured change delay: 2206.1 ms

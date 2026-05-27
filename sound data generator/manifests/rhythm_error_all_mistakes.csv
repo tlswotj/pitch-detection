@@ -1,0 +1,41 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_twinkle_little_star_01_late,twinkle_little_star,작은별,1,late,1,2,C4,G4,0.250000,0.150000,1.200000,1.350000,C4->G4 is late by 150 ms
+rhythm_twinkle_little_star_02_early,twinkle_little_star,작은별,6,early,6,7,G4,F4,0.330000,0.198000,4.800000,4.602000,G4->F4 is early by 198 ms
+rhythm_twinkle_little_star_03_late,twinkle_little_star,작은별,12,late,12,13,D4,C4,0.500000,0.300000,8.400000,8.700000,D4->C4 is late by 300 ms
+rhythm_twinkle_little_star_04_early,twinkle_little_star,작은별,17,early,17,18,F4,E4,0.400000,0.240000,12.000000,11.760000,F4->E4 is early by 240 ms
+rhythm_twinkle_little_star_05_late,twinkle_little_star,작은별,24,late,24,25,F4,E4,0.250000,0.150000,16.800000,16.950000,F4->E4 is late by 150 ms
+rhythm_twinkle_little_star_06_early,twinkle_little_star,작은별,29,early,29,30,C4,G4,0.330000,0.198000,20.400000,20.202000,C4->G4 is early by 198 ms
+rhythm_twinkle_little_star_07_late,twinkle_little_star,작은별,34,late,34,35,G4,F4,0.500000,0.300000,24.000000,24.300000,G4->F4 is late by 300 ms
+rhythm_twinkle_little_star_08_early,twinkle_little_star,작은별,40,early,40,41,D4,C4,0.400000,0.240000,27.600000,27.360000,D4->C4 is early by 240 ms
+rhythm_airplane_01_late,airplane,비행기,0,late,0,1,E4,D4,0.250000,0.138889,0.555556,0.694444,E4->D4 is late by 139 ms
+rhythm_airplane_02_early,airplane,비행기,2,early,2,3,C4,D4,0.330000,0.183333,1.666667,1.483333,C4->D4 is early by 183 ms
+rhythm_airplane_03_late,airplane,비행기,6,late,6,7,E4,D4,0.500000,0.277778,4.444445,4.722222,E4->D4 is late by 278 ms
+rhythm_airplane_04_early,airplane,비행기,13,early,13,14,E4,D4,0.400000,0.222222,9.444445,9.222223,E4->D4 is early by 222 ms
+rhythm_airplane_05_late,airplane,비행기,14,late,14,15,D4,C4,0.250000,0.138889,10.000001,10.138889,D4->C4 is late by 139 ms
+rhythm_airplane_06_early,airplane,비행기,16,early,16,17,D4,E4,0.330000,0.183333,11.111112,10.927778,D4->E4 is early by 183 ms
+rhythm_airplane_07_late,airplane,비행기,21,late,21,22,D4,E4,0.500000,0.277778,14.444445,14.722223,D4->E4 is late by 278 ms
+rhythm_airplane_08_early,airplane,비행기,23,early,23,24,D4,C4,0.400000,0.222222,15.555556,15.333334,D4->C4 is early by 222 ms
+rhythm_nabiya_01_late,nabiya,나비야,0,late,0,1,G4,E4,0.250000,0.144231,0.576923,0.721154,G4->E4 is late by 144 ms
+rhythm_nabiya_02_early,nabiya,나비야,4,early,4,5,F4,D4,0.330000,0.190385,2.884615,2.694230,F4->D4 is early by 190 ms
+rhythm_nabiya_03_late,nabiya,나비야,8,late,8,9,C4,D4,0.500000,0.288461,5.192307,5.480768,C4->D4 is late by 288 ms
+rhythm_nabiya_04_early,nabiya,나비야,10,early,10,11,E4,F4,0.400000,0.230769,6.346153,6.115384,E4->F4 is early by 231 ms
+rhythm_nabiya_05_late,nabiya,나비야,15,late,15,16,G4,E4,0.250000,0.144231,9.807691,9.951922,G4->E4 is late by 144 ms
+rhythm_nabiya_06_early,nabiya,나비야,19,early,19,20,F4,D4,0.330000,0.190385,12.115383,11.924998,F4->D4 is early by 190 ms
+rhythm_nabiya_07_late,nabiya,나비야,23,late,23,24,C4,E4,0.500000,0.288461,14.423075,14.711536,C4->E4 is late by 288 ms
+rhythm_nabiya_08_early,nabiya,나비야,26,early,26,27,G4,C5,0.400000,0.230769,16.153844,15.923075,G4->C5 is early by 231 ms
+rhythm_santoki_01_late,santoki,산토끼,0,late,0,1,G4,E4,0.250000,0.133929,0.535714,0.669643,G4->E4 is late by 134 ms
+rhythm_santoki_02_early,santoki,산토끼,4,early,4,5,E4,C4,0.330000,0.176786,2.678570,2.501784,E4->C4 is early by 177 ms
+rhythm_santoki_03_late,santoki,산토끼,7,late,7,8,E4,D4,0.500000,0.267857,4.285712,4.553569,E4->D4 is late by 268 ms
+rhythm_santoki_04_early,santoki,산토끼,10,early,10,11,E4,G4,0.400000,0.214286,5.892854,5.678568,E4->G4 is early by 214 ms
+rhythm_santoki_05_late,santoki,산토끼,14,late,14,15,C4,G4,0.250000,0.133929,8.035710,8.169638,C4->G4 is late by 134 ms
+rhythm_santoki_06_early,santoki,산토끼,17,early,17,18,G4,E4,0.330000,0.176786,9.642852,9.466066,G4->E4 is early by 177 ms
+rhythm_santoki_07_late,santoki,산토끼,20,late,20,21,D4,F4,0.500000,0.267857,11.249994,11.517851,D4->F4 is late by 268 ms
+rhythm_santoki_08_early,santoki,산토끼,23,early,23,24,D4,C4,0.400000,0.214286,12.857136,12.642850,D4->C4 is early by 214 ms
+rhythm_rock_a_bye_baby_01_late,rock_a_bye_baby,Rock-a-bye Baby,3,late,3,4,B4,A4,0.250000,0.217391,6.956520,7.173911,B4->A4 is late by 217 ms
+rhythm_rock_a_bye_baby_02_early,rock_a_bye_baby,Rock-a-bye Baby,16,early,16,17,A4,G4,0.330000,0.286956,13.913040,13.626083,A4->G4 is early by 287 ms
+rhythm_rock_a_bye_baby_03_late,rock_a_bye_baby,Rock-a-bye Baby,27,late,27,28,D4,G4,0.380000,0.330435,19.565212,19.895647,D4->G4 is late by 330 ms
+rhythm_rock_a_bye_baby_04_early,rock_a_bye_baby,Rock-a-bye Baby,35,early,35,36,G4,A4,0.380000,0.330435,23.913037,23.582603,G4->A4 is early by 330 ms
+rhythm_rock_a_bye_baby_05_late,rock_a_bye_baby,Rock-a-bye Baby,46,late,46,47,B4,D5,0.250000,0.217391,62.173897,62.391288,B4->D5 is late by 217 ms
+rhythm_rock_a_bye_baby_06_early,rock_a_bye_baby,Rock-a-bye Baby,63,early,63,64,B5,A5,0.330000,0.286956,70.869547,70.582591,B5->A5 is early by 287 ms
+rhythm_rock_a_bye_baby_07_late,rock_a_bye_baby,Rock-a-bye Baby,70,late,70,71,E5,D5,0.380000,0.330435,74.782589,75.113024,E5->D5 is late by 330 ms
+rhythm_rock_a_bye_baby_08_early,rock_a_bye_baby,Rock-a-bye Baby,78,early,78,79,F#5,G5,0.400000,0.347826,78.913023,78.565197,F#5->G5 is early by 348 ms

@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_airplane_missing_note,airplane,비행기,missing_note,0.000000,0.555556,1,E4,target note but performance is silent
+silence_airplane_missing_note,airplane,비행기,missing_note,5.000000,5.555556,1,D4,target note but performance is silent
+silence_airplane_missing_note,airplane,비행기,missing_note,10.555556,11.111112,1,D4,target note but performance is silent
+silence_airplane_missing_note,airplane,비행기,missing_note,15.555556,16.666668,1,C4,target note but performance is silent

@@ -1,0 +1,2 @@
+test_id,source_slug,title,boundary_id,kind,prev_index,next_index,prev_note,next_note,amount_beats,amount_s,target_boundary_s,performance_boundary_s,description
+rhythm_santoki_02_early,santoki,산토끼,4,early,4,5,E4,C4,0.330000,0.176786,2.678570,2.501784,E4->C4 is early by 177 ms

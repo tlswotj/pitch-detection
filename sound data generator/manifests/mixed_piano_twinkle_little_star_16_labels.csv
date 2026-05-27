@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,rhythm,early,34,G4,A4,22.680000,22.680000,0.150000,22.680000,22.530000,0,early boundary by 150 ms
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,pitch,wrong_note,25,F4,F#4,16.320000,16.920000,0.000000,,,0,wrong note
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,silence,missing_note,1,C4,REST,0.600000,1.200000,0.000000,,,1,target note is omitted
+mixed_piano_twinkle_little_star_16,twinkle_little_star,작은별,silence,played_in_rest,30,REST,C4,19.920000,20.280000,0.000000,,,0,target rest is played

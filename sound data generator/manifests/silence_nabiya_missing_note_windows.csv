@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_nabiya_missing_note,nabiya,나비야,missing_note,0.000000,0.576923,1,G4,target note but performance is silent
+silence_nabiya_missing_note,nabiya,나비야,missing_note,5.192307,5.769230,1,D4,target note but performance is silent
+silence_nabiya_missing_note,nabiya,나비야,missing_note,10.961537,11.538460,1,E4,target note but performance is silent
+silence_nabiya_missing_note,nabiya,나비야,missing_note,16.153844,17.307690,1,C5,target note but performance is silent

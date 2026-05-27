@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,subtype,target_pos,target_note,performance_note,start_s,end_s,amount_s,target_boundary_s,performance_boundary_s,actual_silence,description
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,rhythm,late,41,E4,D4,27.480000,27.480000,0.300000,27.480000,27.780000,0,late boundary by 300 ms
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,pitch,wrong_note,19,F4,G4,12.120000,12.720000,0.000000,,,0,wrong note
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,silence,missing_note,36,A4,REST,23.280000,23.880000,0.000000,,,1,target note is omitted
+mixed_recorder_twinkle_little_star_15,twinkle_little_star,작은별,silence,played_in_rest,15,REST,G4,9.960000,10.320000,0.000000,,,0,target rest is played

@@ -1,0 +1,5 @@
+test_id,source_slug,title,kind,start_s,end_s,actual_silence,target_state,description
+silence_nabiya_played_in_rest,nabiya,나비야,played_in_rest,0.576923,0.923077,0,REST,target rest but performance plays a note
+silence_nabiya_played_in_rest,nabiya,나비야,played_in_rest,6.115384,6.461538,0,REST,target rest but performance plays a note
+silence_nabiya_played_in_rest,nabiya,나비야,played_in_rest,12.230768,12.576921,0,REST,target rest but performance plays a note
+silence_nabiya_played_in_rest,nabiya,나비야,played_in_rest,17.192305,17.538459,0,REST,target rest but performance plays a note
